@@ -5,3 +5,4 @@
 - Pending (not posted): @mythwright_games "Share your game" thread, with screenshot
 - 2026-12-15 14:17 UTC: supercross WIP (tag IndieDev). https://www.threads.com/u0040motocross_manager/post/Dg-OWScoGpG
 - 2026-12-15 15:3x Brussels reply (pitch + itch link) on @investor_malachy 'Promote yourself' thread
+- 2026-12-15 16:06 Brussels reply (pitch + itch link) on @mythwright_games 'Share your game' thread (text only, no image)
