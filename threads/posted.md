@@ -1,2 +1,5 @@
 # Threads posts (motocross_manager)
 - 2026-12-15 11:14 Brussels: race numbers, national series (AMA-style) career numbers. https://www.threads.com/@motocross_manager/post/Dg9yYB_m2vW
+## Replies (2026-12-15, via browser, Kai-approved)
+- @polynormalgames, @unemployedchicken, @kiekma.games, @milky.way.wishes, @goldenbugstudios (generic friendly), @guardingpearsof "what game are you working on" (pitch + demo in bio)
+- Pending (not posted): @mythwright_games "Share your game" thread, with screenshot
