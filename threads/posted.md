@@ -3,3 +3,4 @@
 ## Replies (2026-12-15, via browser, Kai-approved)
 - @polynormalgames, @unemployedchicken, @kiekma.games, @milky.way.wishes, @goldenbugstudios (generic friendly), @guardingpearsof "what game are you working on" (pitch + demo in bio)
 - Pending (not posted): @mythwright_games "Share your game" thread, with screenshot
+- 2026-12-15 14:17 UTC: supercross WIP (tag IndieDev). https://www.threads.com/u0040motocross_manager/post/Dg-OWScoGpG
