@@ -1,5 +1,5 @@
 # Instagram: New look, same game (dev update carousel, WIP)
-Status: draft, waiting for Kai's OK
+Status: posted. Posted: 2026-12-15 (https://www.instagram.com/p/Dg-3TKVl2He/)
 
 Carousel, 5 slides (1080×1350): `cover.png`, `slide-1..4.png` (render the `.html` files). Before = 981ac1f, after = 57ec2bf, World Motocross Series, seed 6.
 

@@ -1,3 +1,4 @@
 # Instagram posted log
 
 - 2026-12-15 Tue dev update, two championships (WIP): https://www.instagram.com/p/Dg9baGMl7GL/
+- 2026-12-15 20:15 UTC carousel screen-changes https://www.instagram.com/p/Dg-3TKVl2He/
