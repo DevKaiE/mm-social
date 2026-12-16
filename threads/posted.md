@@ -11,3 +11,4 @@
 - 2026-12-15 20:16 Brussels: rider indicators vs exact numbers (tag GameDev). https://www.threads.com/@motocross_manager/post/ (id 18115486244223424). Posts today: 4/5.
 - 2026-12-16 08:11 Brussels: junior move-up / overqualified riders (tag WIP Wednesday). Posts today 1/5, replies 0/10.
 - 2026-12-16 17:04 Brussels: two moto weekends, take points in moto 1 (tag Motocross). Posts today 2/5, replies 0/10.
+- 2026-12-16 21:34 Brussels: junior series are plain series (tag IndieDev). Posts today 3/5, replies 0/10.
