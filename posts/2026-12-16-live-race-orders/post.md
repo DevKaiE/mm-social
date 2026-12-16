@@ -1,5 +1,5 @@
 # Instagram: live race orders (Reel)
-Status: draft. Not posted yet.
+Status: posted. Posted: 2026-12-16 (https://www.instagram.com/reel/DhACViCCMsG/)
 
 Reel, 1080×1920, 21 s, no sound. Screen recording of a real run of the game (seed 6, round 1, 250 qualifying race): gate, start, then Push and Attack on one rider and 2× speed. Recorded headless at 540×960, upscaled.
 
