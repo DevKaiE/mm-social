@@ -9,3 +9,4 @@
 - 2026-12-15 17:2x Brussels: gate picks national series (tag Motocross). https://www.threads.com/@motocross_manager/post/Dg-cH6Uli4-
 - 2026-12-15 20:11 Brussels replies (Kai-approved): @aurashipyard trailer (crew hiring) https://www.threads.com/@motocross_manager/post/Dg-v79ajZ-u ; @soukagames2026 two games in public https://www.threads.com/@motocross_manager/post/Dg-wBMajX9V. Reply cap 10/10 reached.
 - 2026-12-15 20:16 Brussels: rider indicators vs exact numbers (tag GameDev). https://www.threads.com/@motocross_manager/post/ (id 18115486244223424). Posts today: 4/5.
+- 2026-12-16 08:11 Brussels: junior move-up / overqualified riders (tag WIP Wednesday). Posts today 1/5, replies 0/10.
