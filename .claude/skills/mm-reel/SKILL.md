@@ -1,0 +1,87 @@
+---
+name: mm-reel
+description: Make a Motocross Manager Instagram Reel end to end - a true story or mechanic from the game, a triple-hook voice-over script, Gemini/Kokoro voice, Remotion render in the game's look, caption. Use for any reel, short video or "make a reel" request for the game.
+---
+
+# mm-reel
+
+One reel = one true thing from the game, told in 20-30 s, 1080x1920, voice-over plus burned-in captions.
+Everything here runs in a cloud session: no sign-ins and no paid tools except the optional Gemini voice.
+
+## 0. Setup (once per container, about 1 min)
+
+```bash
+bash .claude/skills/mm-reel/scripts/setup.sh      # from the mm-social checkout
+```
+
+This installs the Remotion template's deps, the local Kokoro voice (`~/.venvs/reel`, `~/.cache/kokoro`) and the
+third-party skills used below (`ig-reel`, `ig-human`, `ig-caption`, marketingskills `video`/`social`; all MIT).
+Working copies go in `/tmp/reel-<topic>/`: copy `template/` there, never edit the template in place for one reel.
+
+## 1. Pick the one true thing
+
+Either a **mechanic** that is on main (for an unreleased one, the caption says it's coming) or a **story from a
+fixed-seed season**. Check `POSTED.md` so it isn't a repeat. Follow `/channel_private/instagram.md` for topic rules
+(big systems, no real rider/team/brand names, no hype).
+
+For a story, find a seed instead of inventing one: copy `scripts/seedfinder.test.ts` into the game repo's `src/`
+(temporary, never commit it), run `SEEDS=12 OUT=/tmp/seeds.json npx vitest run src/<file>`, then delete it.
+It plays whole seasons with the game's own engine (~2 s each) and writes per-round standings, leader changes and
+the final gap per class. Good stories: a title flipped late, a small final gap, a long climb from low in the table.
+Change the scoring in the file for other stories (a junior's rise, a team's season). **Every number on screen and
+in the voice comes from that output.** Seed 7, world, 450 is used already (`examples/`).
+
+## 2. Script: the triple hook (Kallaway)
+
+The first 2-3 seconds are three moves, written before anything else:
+1. **Context**: the topic in the very first words, said, shown and written at once.
+2. **Lean**: a stat, a stake or a surprise that makes the viewer want more.
+3. **Snapback**: pull the viewer the opposite way ("Three rounds later, he'd lost the lead.").
+
+Then 2-4 short beats that pay it off (one idea each, the frame changes every beat), and a closing line that
+echoes the hook. 55-75 spoken words in total. Write 3 hook variants and score them with
+`python3 ~/.claude/skills/ig-reel/hookscore.py hooks.txt`; take the top one only if it scores 55 or more, else rewrite.
+Run the script through `/ig-human` and `docs/marketing/voice.md` of the game repo (no hype words, no fake urgency).
+
+Write the script as `script.json` (see `examples/title-race-seed7.script.json`): one entry per beat with a
+`key`, the `text` and the pause after it; `say` spells names for the voice only ("Růžička": "Roozhitchka",
+"450": "four-fifty"); the captions keep the real spelling.
+
+## 3. Voice
+
+```bash
+~/.venvs/reel/bin/python -I .claude/skills/mm-reel/scripts/tts.py script.json /tmp/reel-<topic>
+```
+
+Gemini TTS (env `GEMINI_TOKEN`, model auto-picked or `GEMINI_TTS_MODEL`, voice `Charon` unless the script sets one,
+a `style` line directs the tone) is the default. When the key is missing or the call fails, it falls back to Kokoro
+(`am_michael`) and says so: tell Kai in the report. It writes `public/vo.wav` and `src/vo.json` (line timings).
+
+## 4. Build the reel (Remotion)
+
+- Copy `src/reels/title-race.tsx` to `src/reels/<topic>.tsx` and point `src/Root.tsx` at it. Scenes start at their
+  voice line (`<Scene k="lean" until="snap">`), so timing follows the voice by itself.
+- Use the shared blocks in `src/components.tsx`: `Head` (the on-screen hook per beat, at most ~6 words), `Row`
+  (standings row with team colours), `LineChart`, `Count`, `Tween`, `Captions`, `EndCard`. Colours are the game's
+  tokens (`C`); fonts are Barlow / Barlow Condensed with latin-ext, so accented names render. Load nothing from a CDN.
+- Data goes in `src/data/<topic>.json`, straight from the sim output.
+- Real game footage: record the screen with Playwright (as `docs/marketing/tools/instagram-shots.cjs` in the game
+  repo does, 540x960 or 1080x1920), put it in `public/`, and show it with `<OffthreadVideo>` inside a scene.
+- Safe zone: anything to read sits between y 250 and 1536 and outside the right 140 px.
+
+## 5. Check, render
+
+```bash
+npx remotion still src/index.ts Reel /tmp/s.png --frame=<n>      # one still per scene, plus mid-transition
+npx remotion render src/index.ts Reel out/reel.mp4               # ~45 s for 28 s of video
+```
+
+Look at the stills before rendering: overlaps, text outside the safe zone, wrong glyphs in names, numbers that don't
+match the data. After rendering, check the file: duration, frame count (duration x 30) and a frame at a known time.
+
+## 6. Caption and publish
+
+Caption per `/channel_private/instagram.md` and the game repo's `docs/marketing/voice.md` (`/ig-caption` can lint it),
+then publish as a Reel through the Graph API exactly as that file says (video URL on raw.githubusercontent.com of
+this repo, `posts/<date>-<topic>/reel.mp4`, poll until FINISHED). Keep `script.json`, the reel's `.tsx` and its data
+next to the video in `posts/<date>-<topic>/` so it can be re-rendered, and log it in `POSTED.md`.

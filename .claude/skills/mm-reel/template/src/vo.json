@@ -1,0 +1,50 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "am_michael",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Sixty-four points clear. Six rounds left.",
+   "start": 0.2,
+   "dur": 2.79
+  },
+  {
+   "key": "lean",
+   "text": "The 450 title was Matěj Růžička's to lose.",
+   "start": 3.34,
+   "dur": 3.35
+  },
+  {
+   "key": "snap",
+   "text": "Three rounds later, he'd lost the lead.",
+   "start": 6.94,
+   "dur": 2.33
+  },
+  {
+   "key": "b1",
+   "text": "Kenzo Vermeulen took the lead at Duinhoven, and held it for three rounds.",
+   "start": 9.87,
+   "dur": 4.39
+  },
+  {
+   "key": "b2",
+   "text": "Into the final round, four points apart.",
+   "start": 14.56,
+   "dur": 2.5
+  },
+  {
+   "key": "pay",
+   "text": "Růžička took it back on the last day. By nine points.",
+   "start": 17.56,
+   "dur": 3.46
+  },
+  {
+   "key": "end",
+   "text": "Nobody scripted this. It's one simulated season of Motocross Manager.",
+   "start": 21.62,
+   "dur": 4.93
+  }
+ ],
+ "total": 28.44
+}
