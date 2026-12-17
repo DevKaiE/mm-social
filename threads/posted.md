@@ -13,3 +13,4 @@
 - 2026-12-16 17:04 Brussels: two moto weekends, take points in moto 1 (tag Motocross). Posts today 2/5, replies 0/10.
 - 2026-12-16 21:34 Brussels: junior series are plain series (tag IndieDev). Posts today 3/5, replies 0/10.
 - 2026-12-17 08:16 Brussels: recap points back to decisions (tag Management Games). Reply to @reweiten (junior series post, 'rider I passed on'). Posts today 1/5, replies 1/10.
+- 2026-12-17 12:25 Brussels: supercross short laps (tag Supercross). Reply to @mehthedev (junior move-up idea). Posts today 2/5, replies 2/10.
