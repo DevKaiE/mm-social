@@ -85,3 +85,8 @@ Caption per `/channel_private/instagram.md` and the game repo's `docs/marketing/
 then publish as a Reel through the Graph API exactly as that file says (video URL on raw.githubusercontent.com of
 this repo, `posts/<date>-<topic>/reel.mp4`, poll until FINISHED). Keep `script.json`, the reel's `.tsx` and its data
 next to the video in `posts/<date>-<topic>/` so it can be re-rendered, and log it in `POSTED.md`.
+
+## Style examples (Kai, 2026-12-18: "these are what I'm after")
+`posts/2026-12-18-race-fatigue/` (motocross fans) and `posts/2026-12-18-junior-outgrows/` (management fans): realism
+and depth, a story of choices and consequences, almost no numbers, plain placeholder visuals. Avoid number-heavy
+reels (the R&D sample was rejected as too detailed). Each folder has script.json, the .tsx and caption.txt.

@@ -5,6 +5,6 @@
 - 2026-12-15 20:40 UTC reel 0.4 preview https://www.instagram.com/reel/Dg-57qVBDiN/
 - 2026-12-16 Wed reel live race orders https://www.instagram.com/reel/DhACViCCMsG/
 - 2026-12-17 Thu junior team (image) https://www.instagram.com/p/DhCnvDsEQgS/
-- 2026-12-18 reel race fatigue (moto 2 carry-over, deep sand), posts/2026-12-18-race-fatigue
-- 2026-12-18 reel junior outgrows your team (move-up drive), posts/2026-12-18-junior-outgrows
+- 2026-12-18 reel race fatigue (moto 2 carry-over, deep sand) https://www.instagram.com/reel/DhEUOSHz_DD/ posts/2026-12-18-race-fatigue
+- 2026-12-18 reel junior outgrows your team (move-up drive) https://www.instagram.com/reel/DhEUTsrNwev/ posts/2026-12-18-junior-outgrows
 - Reel sample (not posted): bike R&D diminishing returns (too numeric, Kai rejected the style)
