@@ -24,12 +24,28 @@ Either a **mechanic** that is on main (for an unreleased one, the caption says i
 fixed-seed season**. Check `POSTED.md` so it isn't a repeat. Follow `/channel_private/instagram.md` for topic rules
 (big systems, no real rider/team/brand names, no hype).
 
-For a story, find a seed instead of inventing one: copy `scripts/seedfinder.test.ts` into the game repo's `src/`
-(temporary, never commit it), run `SEEDS=12 OUT=/tmp/seeds.json npx vitest run src/<file>`, then delete it.
-It plays whole seasons with the game's own engine (~2 s each) and writes per-round standings, leader changes and
-the final gap per class. Good stories: a title flipped late, a small final gap, a long climb from low in the table.
-Change the scoring in the file for other stories (a junior's rise, a team's season). **Every number on screen and
-in the voice comes from that output.** Seed 7, world, 450 is used already (`examples/`).
+For a story, find a seed instead of inventing one: copy `scripts/storyfinder.test.ts` into the game repo's `src/`
+(temporary, never commit it), run it, then delete it:
+
+```bash
+SEEDS=12 OUT=/tmp/stories.json npx vitest run src/storyfinder.test.ts                       # built-in world (demo)
+SEEDS=12 RULESET=ama PACK=packs/world-2027-v1.json OUT=/tmp/stories.json npx vitest run src/storyfinder.test.ts
+```
+
+It plays whole seasons and the off-season after with the game's own engine (~3 s each) and writes, per seed:
+`titles` (per class and championship, or division such as 250SX East/West: standings per round, leader changes,
+final gap, a countback tie), `nights` (per round and class: podium, injuries with the session they happened in,
+LCQ riders in the top 5, charges of 10+ places to the podium, wet tracks) and `market` (pre-contracts, promotions,
+renewals, move-ups, with from/to team and the rider's final position). **Every number on screen and in the voice
+comes from that output.**
+
+**A story does not have to be a title race** (Kai, 2026-12-18). Look across all of it: a lead lost to one crash, a
+rider out of the LCQ winning the main, a tie settled on countback, the champion leaving his team, a junior's rise.
+Pick the one with a turn in it (a snapback), not just a big number.
+
+**Worlds** (Kai, 2026-12-18): mix the built-in world (made-up names, all in the demo) and the world 2027 data pack
+(real riders and teams). A reel on the pack says so in the caption, and that the pack is **not in the demo**.
+Used already: seed 7 world 450 (title race, `examples/`); seed 10 AMA 450 on the pack (heat-race injury).
 
 ## 2. Script: the triple hook (Kallaway)
 
@@ -90,3 +106,5 @@ next to the video in `posts/<date>-<topic>/` so it can be re-rendered, and log i
 `posts/2026-12-18-race-fatigue/` (motocross fans) and `posts/2026-12-18-junior-outgrows/` (management fans): realism
 and depth, a story of choices and consequences, almost no numbers, plain placeholder visuals. Avoid number-heavy
 reels (the R&D sample was rejected as too detailed). Each folder has script.json, the .tsx and caption.txt.
+`posts/2026-12-18-sx-heat-race/` (seed story, not a title race): a Supercross lead of 47 points lost to one crash in
+a wet heat race, on the world 2027 pack. Shows how a story reel uses the story finder's output (`sx-heat-seed10.json`).
