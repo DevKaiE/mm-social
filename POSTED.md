@@ -13,3 +13,4 @@
 - 2026-12-18 reel champion's transfer sets off a chain of moves (world 2027 pack, AMA seed 3) https://www.instagram.com/reel/DhFNmbvhEK1/ posts/2026-12-18-market-chain
 - HELD, not posted: reel last in heat, first in main (world 2027 pack, AMA seed 1, Glendale). Kai OK'd it 2026-12-18; post AFTER the 0.4 release. posts/2026-12-18-lcq-glendale
 - 2026-12-18 15:52 slot (made 12:40) reel silly season: pre-contracts, one chance to match (mechanic, management fans) https://www.instagram.com/reel/DhFqjZXCk9E/ posts/2026-12-18-silly-season
+- 2026-12-18 reel silly season story: KTM/Yamaha/Pro Circuit swap five riders (world 2027 pack, AMA seed 4, ElevenLabs voice) https://www.instagram.com/reel/DhF79T-CO_i/ posts/2026-12-18-ktm-yamaha-swap
