@@ -1,14 +1,48 @@
 {
  "engine": "elevenlabs",
  "style": "Read this like a calm, dry motocross commentator, building a little tension",
- "say": {"Coenen": "Koo-nen", "Coenens": "Koo-nens", "Sacha": "Sasha", "Anaheim": "Anna-hime", "Roczen": "Rock-zen"},
+ "say": {
+  "Coenen": "Koo-nen",
+  "Coenens": "Koo-nens",
+  "Sacha": "Sasha",
+  "Anaheim": "Anna-hime",
+  "Roczen": "Rock-zen"
+ },
  "lines": [
-  {"key": "hook", "text": "I ran one hundred simulations. The Coenen brothers won Anaheim 1 together just once.", "gap": 0.3},
-  {"key": "lean", "text": "Sacha took the two-fifty twenty-six times. Lucas took the four-fifty five.", "gap": 0.3},
-  {"key": "snap", "text": "Same night? Once. Seed ninety-six.", "gap": 0.6},
-  {"key": "b1", "text": "Sacha wins heat two, then wins the main.", "gap": 0.4},
-  {"key": "b2", "text": "Lucas wins heat one, then the main. Roczen charges from sixth to second.", "gap": 0.5},
-  {"key": "pay", "text": "One percent.", "gap": 0.6},
-  {"key": "end", "text": "Do you think it can happen? Tell me below. Free demo in bio. It plays best on PC."}
- ]
+  {
+   "key": "hook",
+   "text": "I ran Anaheim 1 a hundred times.",
+   "gap": 0.3
+  },
+  {
+   "key": "lean",
+   "text": "Sacha won the 250 twenty-six times. Lucas won the 450 five.",
+   "gap": 0.3
+  },
+  {
+   "key": "snap",
+   "text": "Both, on the same night? Once.",
+   "gap": 0.6
+  },
+  {
+   "key": "b1",
+   "text": "Sacha wins the 250.",
+   "gap": 0.4
+  },
+  {
+   "key": "b2",
+   "text": "Lucas wins the 450.",
+   "gap": 0.5
+  },
+  {
+   "key": "pay",
+   "text": "One in a hundred.",
+   "gap": 0.6
+  },
+  {
+   "key": "end",
+   "text": "Could it happen for real? Tell me below. Free demo in bio."
+  }
+ ],
+ "continuous": true
 }

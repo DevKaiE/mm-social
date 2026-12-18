@@ -9,6 +9,7 @@ script.json: {"engine": "gemini"|"elevenlabs"|"kokoro", "voice": "...", "style":
   when the key is missing or the call fails, and says so.
 - elevenlabs: env ELEVENLABS_TOKEN (or ELEVENLABS_API_KEY); "voice" is a voice_id (default Chris, iP95p4xoKVk53GoZ742B).
   Falls back to kokoro on failure. "style" is not used.
+  "continuous": true voices all lines as ONE take (smooth flow, no seams); line starts come from the character timestamps.
 - kokoro: env KOKORO_DIR with kokoro.onnx + voices.bin (setup.sh downloads them).
 """
 import base64, json, os, sys, urllib.request
@@ -45,6 +46,17 @@ def elevenlabs(text, voice, key):
                                  data=json.dumps(body).encode(),
                                  headers={"xi-api-key": key, "Content-Type": "application/json"})
     return np.frombuffer(urllib.request.urlopen(req, timeout=120).read(), dtype="<i2").astype(np.float32) / 32768
+
+
+def elevenlabs_take(text, voice, key):
+    """One take with character timestamps: returns (audio, per-character start times)."""
+    body = {"text": text, "model_id": "eleven_multilingual_v2", "voice_settings": {"stability": 0.5, "similarity_boost": 0.75}}
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}/with-timestamps?output_format=pcm_24000",
+                                 data=json.dumps(body).encode(),
+                                 headers={"xi-api-key": key, "Content-Type": "application/json"})
+    r = json.load(urllib.request.urlopen(req, timeout=180))
+    a = np.frombuffer(base64.b64decode(r["audio_base64"]), dtype="<i2").astype(np.float32) / 32768
+    return a, r["alignment"]["character_start_times_seconds"]
 
 
 def main(script_path, out):
@@ -84,6 +96,27 @@ def build(s, engine, key, model, out):
         d = os.environ.get("KOKORO_DIR", os.path.expanduser("~/.cache/kokoro"))
         kok = Kokoro(f"{d}/kokoro.onnx", f"{d}/voices.bin")
     voice = s.get("voice") if s.get("engine", "gemini") == engine and s.get("voice") else {"gemini": "Charon", "elevenlabs": "iP95p4xoKVk53GoZ742B"}.get(engine, "am_michael")
+    if engine == "elevenlabs" and s.get("continuous"):
+        spoken = []
+        for line in s["lines"]:
+            sp = line["text"]
+            for a, b in s.get("say", {}).items():
+                sp = sp.replace(a, b)
+            spoken.append(sp)
+        a, starts = elevenlabs_take(" ".join(spoken), voice, key)
+        a = np.concatenate([np.zeros(int(0.2 * SR), np.float32), a])
+        meta, pos = [], 0
+        for i, line in enumerate(s["lines"]):
+            st = starts[pos] + 0.2
+            nxt = starts[pos + len(spoken[i]) + 1] + 0.2 if i + 1 < len(spoken) else len(a) / SR
+            meta.append({"key": line["key"], "text": line["text"], "start": round(st, 2), "dur": round(nxt - st, 2)})
+            pos += len(spoken[i]) + 1
+        sf.write(f"{out}/public/vo.wav", a, SR)
+        total = round(len(a) / SR + s.get("tail", 1.6), 2)
+        json.dump({"engine": engine, "model": None, "voice": voice, "lines": meta, "total": total},
+                  open(f"{out}/src/vo.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(f"{engine} {voice}: {len(a) / SR:.1f}s one take")
+        return
     parts, meta, t = [np.zeros(int(0.2 * SR), np.float32)], [], 0.2
     for line in s["lines"]:
         spoken = line["text"]
