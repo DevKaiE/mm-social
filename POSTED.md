@@ -7,4 +7,5 @@
 - 2026-12-17 Thu junior team (image) https://www.instagram.com/p/DhCnvDsEQgS/
 - 2026-12-18 reel race fatigue (moto 2 carry-over, deep sand) https://www.instagram.com/reel/DhEUOSHz_DD/ posts/2026-12-18-race-fatigue
 - 2026-12-18 reel junior outgrows your team (move-up drive) https://www.instagram.com/reel/DhEUTsrNwev/ posts/2026-12-18-junior-outgrows
+- 2026-12-18 07:52 Fri image race numbers (small details) https://www.instagram.com/p/DhFJ9BMjZiG/ posts/2026-12-18-race-numbers
 - Reel sample (not posted): bike R&D diminishing returns (too numeric, Kai rejected the style)
