@@ -16,3 +16,4 @@
 - 2026-12-17 12:25 Brussels: supercross short laps (tag Supercross). Reply to @mehthedev (junior move-up idea). Posts today 2/5, replies 2/10.
 - 2026-12-17 16:55 Brussels: tables keep sorting/filters, colour scaled (tag GameDev). Posts today 3/5, replies 2/10.
 - 2026-12-17 20:26 Brussels: holeshot isn't everything (tag Motocross). Posts today 4/5, replies 2/10.
+- 2026-12-18 08:13 Brussels: potential as indicator vs number question (tag FeedbackFriday). Posts today 1/5, replies 0/10.
