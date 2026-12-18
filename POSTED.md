@@ -14,3 +14,4 @@
 - HELD, not posted: reel last in heat, first in main (world 2027 pack, AMA seed 1, Glendale). Kai OK'd it 2026-12-18; post AFTER the 0.4 release. posts/2026-12-18-lcq-glendale
 - 2026-12-18 15:52 slot (made 12:40) reel silly season: pre-contracts, one chance to match (mechanic, management fans) https://www.instagram.com/reel/DhFqjZXCk9E/ posts/2026-12-18-silly-season
 - 2026-12-18 reel silly season story: KTM/Yamaha/Pro Circuit swap five riders (world 2027 pack, AMA seed 4, ElevenLabs voice) https://www.instagram.com/reel/DhF79T-CO_i/ posts/2026-12-18-ktm-yamaha-swap
+- 2026-12-18 reel both Coenen brothers win Anaheim 1, 1 in 100 sims (world 2027 pack, AMA seed 96; voice George, one-take ElevenLabs) https://www.instagram.com/reel/DhF_FK7x5Ra/ posts/2026-12-18-coenen-anaheim
