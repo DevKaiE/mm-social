@@ -100,12 +100,17 @@ export const Captions: React.FC<{ endKey: string }> = ({ endKey }) => {
   </div>
 }
 
+/** Quiet "plays best on PC" line at the top, on screen for the whole reel (Kai, 2026-12-18: many people open the
+ *  browser demo on a phone and few download it; keep it subtle). Every reel renders it once, at the root. */
+export const PcNotice = () =>
+  <div style={{ position: 'absolute', top: 206, left: 70, fontFamily: 'Barlow', fontWeight: 500, fontSize: 30, color: C.mut, opacity: 0.75 }}>Motocross Manager · plays best on PC</div>
+
 /** The closing card; fades in after `delay` frames of the scene. */
 export const EndCard: React.FC<{ line: string; delay?: number }> = ({ line, delay = 0 }) => {
   const p = useIn(delay)
   return <AbsoluteFill style={{ background: C.bg, opacity: p, alignItems: 'center', justifyContent: 'center', gap: 36 }}>
     <div style={{ fontFamily: 'BC', fontWeight: 800, fontSize: 170, lineHeight: 0.9, color: C.hot, textAlign: 'center' }}>MOTOCROSS<br />MANAGER</div>
-    <div style={{ fontFamily: 'Barlow', fontWeight: 600, fontSize: 50, color: C.fg }}>{line}</div>
+    <div style={{ fontFamily: 'Barlow', fontWeight: 600, fontSize: 50, color: C.fg, textAlign: 'center', maxWidth: 860 }}>{line}</div>
     <div style={{ fontFamily: 'Barlow', fontWeight: 600, fontSize: 44, color: C.mut }}>Free demo · link in bio</div>
   </AbsoluteFill>
 }

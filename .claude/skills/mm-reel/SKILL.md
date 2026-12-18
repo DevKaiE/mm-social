@@ -20,7 +20,9 @@ Working copies go in `/tmp/reel-<topic>/`: copy `template/` there, never edit th
 
 ## 1. Pick the one true thing
 
-Either a **mechanic** that is on main (for an unreleased one, the caption says it's coming) or a **story from a
+First read the insights of the last posts (routine in `/channel_private/instagram.md`) and lean towards what reached
+most people: so far real-world-pack story reels. Alternate the audience: motocross fans one reel, management-game
+fans the next. Then pick either a **mechanic** that is on main (for an unreleased one, the caption says it's coming) or a **story from a
 fixed-seed season**. Check `POSTED.md` so it isn't a repeat. Follow `/channel_private/instagram.md` for topic rules
 (big systems, no real rider/team/brand names, no hype).
 
@@ -55,7 +57,8 @@ The first 2-3 seconds are three moves, written before anything else:
 3. **Snapback**: pull the viewer the opposite way ("Three rounds later, he'd lost the lead.").
 
 Then 2-4 short beats that pay it off (one idea each, the frame changes every beat), and a closing line that
-echoes the hook. 55-75 spoken words in total. Write 3 hook variants and score them with
+echoes the hook, followed by a short last line that says the demo plays best on PC ("Free demo in bio. It plays
+best on PC."), spoken over the `EndCard`. 55-75 spoken words in total. Write 3 hook variants and score them with
 `python3 ~/.claude/skills/ig-reel/hookscore.py hooks.txt`; take the top one only if it scores 55 or more, else rewrite.
 Run the script through `/ig-human` and `docs/marketing/voice.md` of the game repo (no hype words, no fake urgency).
 
@@ -77,6 +80,9 @@ a `style` line directs the tone) is the default. When the key is missing or the 
 
 - Copy `src/reels/title-race.tsx` to `src/reels/<topic>.tsx` and point `src/Root.tsx` at it. Scenes start at their
   voice line (`<Scene k="lean" until="snap">`), so timing follows the voice by itself.
+- **Every reel shows `<PcNotice />`** (Kai, 2026-12-18): a quiet grey "Motocross Manager · plays best on PC" line at
+  the top for the whole video (subtle on purpose: Kai rejected a pill and a big card) (many people open the browser demo on a phone and few download it). Render it once at the root, after the
+  scenes; keep the scene heads below it (they start at y 280). Never drop it for one reel. End on `EndCard`.
 - Use the shared blocks in `src/components.tsx`: `Head` (the on-screen hook per beat, at most ~6 words), `Row`
   (standings row with team colours), `LineChart`, `Count`, `Tween`, `Captions`, `EndCard`. Colours are the game's
   tokens (`C`); fonts are Barlow / Barlow Condensed with latin-ext, so accented names render. Load nothing from a CDN.
@@ -97,8 +103,9 @@ match the data. After rendering, check the file: duration, frame count (duration
 
 ## 6. Caption and publish
 
-Caption per `/channel_private/instagram.md` and the game repo's `docs/marketing/voice.md` (`/ig-caption` can lint it),
-then publish as a Reel through the Graph API exactly as that file says (video URL on raw.githubusercontent.com of
+Caption per `/channel_private/instagram.md` and the game repo's `docs/marketing/voice.md` (`/ig-caption` can lint it).
+Every caption ends with the demo line plus the PC line, e.g. "Free demo in bio, you get the whole first season. It
+plays best on PC, so grab it on your computer. Full game from $4." Then publish as a Reel through the Graph API exactly as that file says (video URL on raw.githubusercontent.com of
 this repo, `posts/<date>-<topic>/reel.mp4`, poll until FINISHED). Keep `script.json`, the reel's `.tsx` and its data
 next to the video in `posts/<date>-<topic>/` so it can be re-rendered, and log it in `POSTED.md`.
 
