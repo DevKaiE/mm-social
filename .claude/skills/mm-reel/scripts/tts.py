@@ -2,13 +2,13 @@
 
   python -I tts.py script.json <template dir>        writes public/vo.wav and src/vo.json
 
-script.json: {"engine": "gemini"|"kokoro", "voice": "...", "style": "...", "say": {"Růžička": "Roozhitchka"},
+script.json: {"engine": "gemini"|"elevenlabs"|"kokoro", "voice": "...", "style": "...", "say": {"Růžička": "Roozhitchka"},
               "lines": [{"key": "hook", "text": "...", "gap": 0.35}, ...], "tail": 1.6}
 - "say" swaps words for the voice only; captions keep the real spelling.
 - gemini: env GEMINI_TOKEN, model env GEMINI_TTS_MODEL or the first model whose name has "tts". Falls back to kokoro
   when the key is missing or the call fails, and says so.
-- elevenlabs: env ELEVENLABS_TOKEN (or ELEVENLABS_API_KEY), voice = voice_id (default Brian), model eleven_multilingual_v2.
-  Falls back to kokoro on a missing key or a failed call.
+- elevenlabs: env ELEVENLABS_TOKEN (or ELEVENLABS_API_KEY); "voice" is a voice_id (default Chris, iP95p4xoKVk53GoZ742B).
+  Falls back to kokoro on failure. "style" is not used.
 - kokoro: env KOKORO_DIR with kokoro.onnx + voices.bin (setup.sh downloads them).
 """
 import base64, json, os, sys, urllib.request
@@ -39,10 +39,11 @@ def gemini(text, voice, style, key, model):
     return np.frombuffer(base64.b64decode(part["data"]), dtype="<i2").astype(np.float32) / 32768
 
 
-def eleven(text, voice, key):
-    body = {"text": text, "model_id": "eleven_multilingual_v2", "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.3}}
+def elevenlabs(text, voice, key):
+    body = {"text": text, "model_id": "eleven_multilingual_v2", "voice_settings": {"stability": 0.5, "similarity_boost": 0.75}}
     req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=pcm_24000",
-                                 data=json.dumps(body).encode(), headers={"xi-api-key": key, "Content-Type": "application/json"})
+                                 data=json.dumps(body).encode(),
+                                 headers={"xi-api-key": key, "Content-Type": "application/json"})
     return np.frombuffer(urllib.request.urlopen(req, timeout=120).read(), dtype="<i2").astype(np.float32) / 32768
 
 
@@ -54,11 +55,12 @@ def main(script_path, out):
         key = os.environ.get("ELEVENLABS_TOKEN") or os.environ.get("ELEVENLABS_API_KEY")
         try:
             if not key:
-                raise RuntimeError("no ElevenLabs key set")
-            return build(s, engine, key, None, out)
+                raise RuntimeError("ELEVENLABS_TOKEN not set")
+            build(s, engine, key, None, out)
+            return
         except Exception as e:  # noqa: BLE001
             print(f"elevenlabs failed ({e}); using kokoro", file=sys.stderr)
-            return build(s, "kokoro", key, None, out)
+            engine = "kokoro"
     if engine == "gemini":
         try:
             if not key:
@@ -70,7 +72,7 @@ def main(script_path, out):
     try:
         build(s, engine, key, model, out)
     except Exception as e:  # noqa: BLE001
-        if engine != "gemini":
+        if engine not in ("gemini", "elevenlabs"):
             raise
         print(f"gemini failed ({e}); using kokoro", file=sys.stderr)
         build(s, "kokoro", key, None, out)
@@ -81,20 +83,20 @@ def build(s, engine, key, model, out):
         from kokoro_onnx import Kokoro
         d = os.environ.get("KOKORO_DIR", os.path.expanduser("~/.cache/kokoro"))
         kok = Kokoro(f"{d}/kokoro.onnx", f"{d}/voices.bin")
-    voice = s.get("voice") if s.get("engine", "gemini") == engine and s.get("voice") else {"gemini": "Charon", "elevenlabs": "nPczCjzI2devNBz1zQrb"}.get(engine, "am_michael")
+    voice = s.get("voice") if s.get("engine", "gemini") == engine and s.get("voice") else {"gemini": "Charon", "elevenlabs": "iP95p4xoKVk53GoZ742B"}.get(engine, "am_michael")
     parts, meta, t = [np.zeros(int(0.2 * SR), np.float32)], [], 0.2
     for line in s["lines"]:
         spoken = line["text"]
         for a, b in s.get("say", {}).items():
             spoken = spoken.replace(a, b)
-        if engine == "elevenlabs":
-            a = np.trim_zeros(eleven(spoken, voice, key), "fb")
-        elif engine == "gemini":
+        if engine == "gemini":
             a = gemini(spoken, voice, s.get("style", ""), key, model)
+        elif engine == "elevenlabs":
+            a = elevenlabs(spoken, voice, key)
         else:
             a, _ = kok.create(spoken, voice=voice, speed=s.get("speed", 1.12), lang="en-us" if voice[0] == "a" else "en-gb")
             a = a.astype(np.float32)
-        a = np.trim_zeros(a, "fb") if engine == "gemini" else a
+        a = np.trim_zeros(a, "fb") if engine != "kokoro" else a
         meta.append({"key": line["key"], "text": line["text"], "start": round(t, 2), "dur": round(len(a) / SR, 2)})
         parts += [a, np.zeros(int(line.get("gap", 0.3) * SR), np.float32)]
         t += len(a) / SR + line.get("gap", 0.3)
