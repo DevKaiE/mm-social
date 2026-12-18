@@ -11,44 +11,45 @@
  "lines": [
   {
    "key": "hook",
-   "text": "I ran Anaheim 1 a hundred times!",
-   "gap": 0.3
+   "text": "I simulated Anaheim 1 a hundred times, and the Coenen brothers won on the same night just once.",
+   "gap": 0
   },
   {
    "key": "lean",
-   "text": "Sacha won the 250 twenty-six times. Lucas won the 450 five.",
-   "gap": 0.3
+   "text": "Sacha took the 250 twenty-six times. Lucas took the 450 only five.",
+   "gap": 0
   },
   {
    "key": "snap",
-   "text": "Both, on the same night? Once.",
-   "gap": 0.6
+   "text": "So both, on one night? That's seed ninety-six.",
+   "gap": 0
   },
   {
    "key": "b1",
-   "text": "Sacha wins the 250.",
-   "gap": 0.4
+   "text": "Sacha wins the 250 main,",
+   "gap": 0
   },
   {
    "key": "b2",
-   "text": "Lucas wins the 450.",
-   "gap": 0.5
+   "text": "and Lucas wins the 450 right after.",
+   "gap": 0
   },
   {
    "key": "pay",
    "text": "One in a hundred.",
-   "gap": 0.6
+   "gap": 0
   },
   {
    "key": "end",
-   "text": "Could it happen for real? Tell me below. Free demo in bio."
+   "text": "Think it can happen for real? Tell me below. Free demo in bio.",
+   "gap": 0
   }
  ],
  "continuous": true,
  "voice_settings": {
-  "stability": 0.28,
-  "style": 0.55,
+  "stability": 0.4,
+  "style": 0.35,
   "use_speaker_boost": true
  },
- "voice": "cjVigY5qzO86Huf0OWal"
+ "voice": "bIHbv24MWmeRgasZH58o"
 }
