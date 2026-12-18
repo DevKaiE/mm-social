@@ -11,7 +11,7 @@
  "lines": [
   {
    "key": "hook",
-   "text": "I ran Anaheim 1 a hundred times.",
+   "text": "I ran Anaheim 1 a hundred times!",
    "gap": 0.3
   },
   {
@@ -44,5 +44,10 @@
    "text": "Could it happen for real? Tell me below. Free demo in bio."
   }
  ],
- "continuous": true
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.28,
+  "style": 0.55,
+  "use_speaker_boost": true
+ }
 }

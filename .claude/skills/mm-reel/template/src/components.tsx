@@ -18,7 +18,7 @@ export const Fonts = () => <style>{[
   face('Barlow', 'barlow-latin-500-normal', 500), face('Barlow', 'barlow-latin-ext-500-normal', 500, EXT),
 ].join('\n')}</style>
 
-type Line = { key: string; start: number; dur: number; text: string }
+type Line = { key: string; start: number; dur: number; text: string; words?: { w: string; s: number; e: number }[] }
 export const LINES = Object.fromEntries((vo.lines as Line[]).map((l) => [l.key, l])) as Record<string, Line>
 
 /** A scene from one voice-over line's start to the next given line's start (or the end). */
@@ -87,6 +87,7 @@ export const Captions: React.FC<{ endKey: string }> = ({ endKey }) => {
   const t = useCurrentFrame() / FPS
   if (t > LINES[endKey].start) return null
   const chunks = (vo.lines as Line[]).flatMap((l) => {
+    if (l.words) return l.words.flatMap((w, i) => i % 2 ? [] : [{ c: l.words!.slice(i, i + 2).map((x) => x.w).join(' '), s: w.s, e: (l.words![i + 2]?.s ?? l.words![Math.min(i + 1, l.words!.length - 1)].e + 0.1) }])
     const w = l.text.split(' '), cs: string[] = []
     for (let i = 0; i < w.length; i += 2) cs.push(w.slice(i, i + 2).join(' '))
     const tot = cs.reduce((n, c) => n + c.length, 0); let s = l.start
