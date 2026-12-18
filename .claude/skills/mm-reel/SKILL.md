@@ -80,8 +80,8 @@ a `style` line directs the tone) is the default. When the key is missing or the 
 
 - Copy `src/reels/title-race.tsx` to `src/reels/<topic>.tsx` and point `src/Root.tsx` at it. Scenes start at their
   voice line (`<Scene k="lean" until="snap">`), so timing follows the voice by itself.
-- **Every reel shows `<PcNotice />`** (Kai, 2026-12-18): a small "Plays best on PC" pill at the top for the whole
-  video (many people open the browser demo on a phone and few download it). Render it once at the root, after the
+- **Every reel shows `<PcNotice />`** (Kai, 2026-12-18): a quiet grey "Motocross Manager · plays best on PC" line at
+  the top for the whole video (subtle on purpose: Kai rejected a pill and a big card) (many people open the browser demo on a phone and few download it). Render it once at the root, after the
   scenes; keep the scene heads below it (they start at y 280). Never drop it for one reel. End on `EndCard`.
 - Use the shared blocks in `src/components.tsx`: `Head` (the on-screen hook per beat, at most ~6 words), `Row`
   (standings row with team colours), `LineChart`, `Count`, `Tween`, `Captions`, `EndCard`. Colours are the game's

@@ -100,13 +100,10 @@ export const Captions: React.FC<{ endKey: string }> = ({ endKey }) => {
   </div>
 }
 
-/** Small "Plays best on PC" notice at the top, on screen for the whole reel (Kai, 2026-12-18: many people open the
- *  browser demo on a phone and few download it). Every reel renders it once, at the root, above all scenes. */
+/** Quiet "plays best on PC" line at the top, on screen for the whole reel (Kai, 2026-12-18: many people open the
+ *  browser demo on a phone and few download it; keep it subtle). Every reel renders it once, at the root. */
 export const PcNotice = () =>
-  <div style={{ position: 'absolute', top: 196, left: 70, display: 'flex', alignItems: 'center', gap: 14, padding: '8px 22px',
-    borderRadius: 999, background: C.card, border: `2px solid ${C.hot}`, fontFamily: 'Barlow', fontWeight: 600, fontSize: 32, color: C.fg }}>
-    <span style={{ color: C.hot }}>●</span>Plays best on PC · free demo
-  </div>
+  <div style={{ position: 'absolute', top: 206, left: 70, fontFamily: 'Barlow', fontWeight: 500, fontSize: 30, color: C.mut, opacity: 0.75 }}>Motocross Manager · plays best on PC</div>
 
 /** The closing card; fades in after `delay` frames of the scene. */
 export const EndCard: React.FC<{ line: string; delay?: number }> = ({ line, delay = 0 }) => {
