@@ -7,7 +7,7 @@ script.json: {"engine": "gemini"|"elevenlabs"|"kokoro", "voice": "...", "style":
 - "say" swaps words for the voice only; captions keep the real spelling.
 - gemini: env GEMINI_TOKEN, model env GEMINI_TTS_MODEL or the first model whose name has "tts". Falls back to kokoro
   when the key is missing or the call fails, and says so.
-- elevenlabs: env ELEVENLABS_TOKEN (or ELEVENLABS_API_KEY); "voice" is a voice_id (default Chris, iP95p4xoKVk53GoZ742B).
+- elevenlabs: env ELEVENLABS_TOKEN (or ELEVENLABS_API_KEY); "voice" is a voice_id (default George, JBFqnCBsd6RMkjVDRZzb).
   "voice_settings": {"stability": 0.3, "style": 0.5} for more expression (lower stability = livelier). Falls back to kokoro on failure. "style" is not used.
   "continuous": true voices all lines as ONE take (smooth flow, no seams); line starts come from the character timestamps.
 - kokoro: env KOKORO_DIR with kokoro.onnx + voices.bin (setup.sh downloads them).
@@ -95,7 +95,7 @@ def build(s, engine, key, model, out):
         from kokoro_onnx import Kokoro
         d = os.environ.get("KOKORO_DIR", os.path.expanduser("~/.cache/kokoro"))
         kok = Kokoro(f"{d}/kokoro.onnx", f"{d}/voices.bin")
-    voice = s.get("voice") if s.get("engine", "gemini") == engine and s.get("voice") else {"gemini": "Charon", "elevenlabs": "iP95p4xoKVk53GoZ742B"}.get(engine, "am_michael")
+    voice = s.get("voice") if s.get("engine", "gemini") == engine and s.get("voice") else {"gemini": "Charon", "elevenlabs": "JBFqnCBsd6RMkjVDRZzb"}.get(engine, "bm_george" if s.get("engine") == "elevenlabs" else "am_michael")
     if engine == "elevenlabs" and s.get("continuous"):
         spoken = []
         for line in s["lines"]:

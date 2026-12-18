@@ -72,9 +72,15 @@ Write the script as `script.json` (see `examples/title-race-seed7.script.json`):
 ~/.venvs/reel/bin/python -I .claude/skills/mm-reel/scripts/tts.py script.json /tmp/reel-<topic>
 ```
 
-Gemini TTS (env `GEMINI_TOKEN`, model auto-picked or `GEMINI_TTS_MODEL`, voice `Charon` unless the script sets one,
-a `style` line directs the tone) is the default. When the key is missing or the call fails, it falls back to Kokoro
-(`am_michael`) and says so: tell Kai in the report. It writes `public/vo.wav` and `src/vo.json` (line timings).
+**Default: ElevenLabs, voice George** (`"engine": "elevenlabs"`, `"voice": "JBFqnCBsd6RMkjVDRZzb"`, warm British storyteller; Kai
+2026-12-18: "George is a good voice"). Env `ELEVENLABS_TOKEN`. Set `"continuous": true` so all lines are ONE take (smooth,
+no seams between clips; line and word times come from the character timestamps, captions follow the spoken words) and
+`"voice_settings": {"stability": 0.4, "style": 0.35}` (lower stability = livelier; 0.5 sounded monotone). Gaps are 0.
+Only the account's premade voices work: Voice Library voices (Louis, James, Mark) fail with 402 on this plan. Other
+premade male voices: Liam, Brian, Eric, Will, Daniel (British), Chris, Roger.
+Free fallbacks, used automatically when ElevenLabs has no key or fails: Kokoro `bm_george` (British, closest to George;
+also `bm_lewis`, `bm_daniel`), then Gemini (key out of credit 2026-12-17). Tell Kai when a fallback was used.
+It writes `public/vo.wav` and `src/vo.json` (line timings and per-word times).
 
 ## 4. Build the reel (Remotion)
 
@@ -108,6 +114,14 @@ Every caption ends with the demo line plus the PC line, e.g. "Free demo in bio, 
 plays best on PC, so grab it on your computer. Full game from $4." Then publish as a Reel through the Graph API exactly as that file says (video URL on raw.githubusercontent.com of
 this repo, `posts/<date>-<topic>/reel.mp4`, poll until FINISHED). Keep `script.json`, the reel's `.tsx` and its data
 next to the video in `posts/<date>-<topic>/` so it can be re-rendered, and log it in `POSTED.md`.
+
+## Coenen reel = the pace and style Kai wants ("speed and hooks and style is very good", 2026-12-18)
+`posts/2026-12-18-coenen-anaheim/`: about 22-26 s, 7 lines, one fact per scene, almost no detail. Hook is a question
+with the stake and the sim count in it ("Could both Coenens win Anaheim 1? I ran it a hundred times." scored 51 OK, the
+long statement version 45 WEAK: keep a hook under about 12 words, ~4 s). Then the lean (two numbers), the snap
+("Both on one night? Seed ninety-six."), two short payoff lines, "One in a hundred.", then the CTA. Contractions, short
+sentences that run into each other, no stats beyond the ones the story needs. Do NOT list heat results or extra riders
+(Kai: "too detailed"). Always: one continuous voice take, word-synced captions, scored hook, ig-human pass.
 
 ## Style examples (Kai, 2026-12-18: "these are what I'm after")
 `posts/2026-12-18-race-fatigue/` (motocross fans) and `posts/2026-12-18-junior-outgrows/` (management fans): realism
