@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "style": "Read this like a calm, dry motocross commentator telling paddock gossip, a little wry",
+ "say": {"DiFrancesco": "Dee-Fran-chess-co", "Husqvarna": "Husk-varna", "250": "two-fifty"},
+ "lines": [
+  {"key": "hook", "text": "Three 250 teams swapped riders in one off-season.", "gap": 0.3},
+  {"key": "lean", "text": "Red Bull KTM lost DiFrancesco and Bennick to Yamaha.", "gap": 0.25},
+  {"key": "snap", "text": "Then Yamaha sent Gordon the other way.", "gap": 0.6},
+  {"key": "b1", "text": "Levi Kitchen left Pro Circuit Kawasaki for KTM.", "gap": 0.5},
+  {"key": "b2", "text": "And Pro Circuit filled his seat with Carson Wood, from Yamaha.", "gap": 0.5},
+  {"key": "pay", "text": "Five riders, three teams, and nobody planned it together.", "gap": 0.6},
+  {"key": "end", "text": "Every team in Motocross Manager shops for next year. Yours too."}
+ ]
+}

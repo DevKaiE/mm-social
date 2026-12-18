@@ -1,0 +1,160 @@
+{
+ "seed": 4,
+ "ruleset": "ama",
+ "pack": "packs/world-2027-v1.json",
+ "riders": {
+  "r11": {
+   "name": "Ryder DiFrancesco",
+   "age": 22,
+   "nat": "USA",
+   "team": "Red Bull KTM Factory Racing"
+  },
+  "r12": {
+   "name": "Daxton Bennick",
+   "age": 21,
+   "nat": "USA",
+   "team": "Red Bull KTM Factory Racing"
+  },
+  "r20": {
+   "name": "Landen Gordon",
+   "age": 19,
+   "nat": "USA",
+   "team": "Monster Energy Yamaha Star Racing"
+  },
+  "r21": {
+   "name": "Carson Wood",
+   "age": 19,
+   "nat": "USA",
+   "team": "Monster Energy Yamaha Star Racing"
+  },
+  "r42": {
+   "name": "Levi Kitchen",
+   "age": 26,
+   "nat": "USA",
+   "team": "Monster Energy Pro Circuit Kawasaki"
+  }
+ },
+ "moves": [
+  {
+   "riderId": "r11",
+   "classId": "250",
+   "fromTeam": "Red Bull KTM Factory Racing",
+   "team": "Monster Energy Yamaha Star Racing",
+   "finalPosition": 8
+  },
+  {
+   "riderId": "r42",
+   "classId": "250",
+   "fromTeam": "Monster Energy Pro Circuit Kawasaki",
+   "team": "Red Bull KTM Factory Racing",
+   "finalPosition": 5
+  },
+  {
+   "riderId": "r12",
+   "classId": "250",
+   "fromTeam": "Red Bull KTM Factory Racing",
+   "team": "Monster Energy Yamaha Star Racing",
+   "finalPosition": 13
+  },
+  {
+   "riderId": "r20",
+   "classId": "250",
+   "fromTeam": "Monster Energy Yamaha Star Racing",
+   "team": "Red Bull KTM Factory Racing",
+   "finalPosition": 16
+  },
+  {
+   "riderId": "r21",
+   "classId": "250",
+   "fromTeam": "Monster Energy Yamaha Star Racing",
+   "team": "Monster Energy Pro Circuit Kawasaki",
+   "finalPosition": 22
+  }
+ ],
+ "colors": {
+  "Monster Energy Yamaha Star Racing": {
+   "primary": "#1239a0",
+   "secondary": "#000000"
+  },
+  "Monster Energy Pro Circuit Kawasaki": {
+   "primary": "#54b948",
+   "secondary": "#ffffff"
+  },
+  "Red Bull KTM Factory Racing": {
+   "primary": "#ff6600",
+   "secondary": "#1e2a5a"
+  },
+  "Honda HRC Progressive": {
+   "primary": "#e60012",
+   "secondary": "#ffffff"
+  },
+  "Rick Ware Racing ClubMX Yamaha": {
+   "primary": "#ea0b2a",
+   "secondary": "#43bce6"
+  },
+  "Rocky Mountain ATV/MC Team Tedder Husqvarna": {
+   "primary": "#1239a0",
+   "secondary": "#ffffff"
+  },
+  "AWM Fulfillment PMG Suzuki": {
+   "primary": "#f4d000",
+   "secondary": "#1100ff"
+  },
+  "Quad Lock Honda": {
+   "primary": "#fe0000",
+   "secondary": "#2261ae"
+  },
+  "Troy Lee Designs Red Bull Ducati Factory Racing": {
+   "primary": "#cc0000",
+   "secondary": "#fff700"
+  },
+  "Monster Energy Kawasaki": {
+   "primary": "#54b948",
+   "secondary": "#111111"
+  },
+  "5.11 Triumph Factory Racing": {
+   "primary": "#111111",
+   "secondary": "#ffffff"
+  },
+  "ISRT Kawasaki": {
+   "primary": "#000000",
+   "secondary": "#54b948"
+  },
+  "Champion Tool Storage KMR KTM": {
+   "primary": "#0999d7",
+   "secondary": "#ff4900"
+  },
+  "AEO Powersports Husqvarna Racing": {
+   "primary": "#000000",
+   "secondary": "#ffffff"
+  },
+  "Dirt Legal Dirt Bike Depot KTM": {
+   "primary": "#ff6600",
+   "secondary": "#111111"
+  },
+  "HBI Werks Triumph Bridgestone Racing": {
+   "primary": "#111111",
+   "secondary": "#f2c400"
+  },
+  "Liqui Moly Beta Racing": {
+   "primary": "#d71920",
+   "secondary": "#ffffff"
+  },
+  "ROKiT Partzilla PRMX Yamaha": {
+   "primary": "#1239a0",
+   "secondary": "#ff5a00"
+  },
+  "Toyota of Redlands BarX Husqvarna": {
+   "primary": "#1239a0",
+   "secondary": "#f2c400"
+  },
+  "Test Racing": {
+   "primary": "#d92d20",
+   "secondary": "#ffffff"
+  },
+  "Heartbeat Hot Sauce Solitaire Yamaha": {
+   "primary": "#1239a0",
+   "secondary": "#e5e7eb"
+  }
+ }
+}
