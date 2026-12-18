@@ -100,12 +100,18 @@ export const Captions: React.FC<{ endKey: string }> = ({ endKey }) => {
   </div>
 }
 
-/** The closing card; fades in after `delay` frames of the scene. */
+/** Closing card. Every reel ends on it (Kai, 2026-12-18): the "plays best on PC" badge is required, because many
+ *  people open the browser demo on a phone and few download it. Keep it on screen for at least 2.5 s. */
 export const EndCard: React.FC<{ line: string; delay?: number }> = ({ line, delay = 0 }) => {
   const p = useIn(delay)
+  const pc = useIn(delay + 8)
   return <AbsoluteFill style={{ background: C.bg, opacity: p, alignItems: 'center', justifyContent: 'center', gap: 36 }}>
     <div style={{ fontFamily: 'BC', fontWeight: 800, fontSize: 170, lineHeight: 0.9, color: C.hot, textAlign: 'center' }}>MOTOCROSS<br />MANAGER</div>
-    <div style={{ fontFamily: 'Barlow', fontWeight: 600, fontSize: 50, color: C.fg }}>{line}</div>
-    <div style={{ fontFamily: 'Barlow', fontWeight: 600, fontSize: 44, color: C.mut }}>Free demo · link in bio</div>
+    <div style={{ fontFamily: 'Barlow', fontWeight: 600, fontSize: 50, color: C.fg, textAlign: 'center', maxWidth: 860 }}>{line}</div>
+    <div style={{ opacity: pc, transform: `scale(${0.9 + 0.1 * pc})`, marginTop: 24, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10,
+      border: `6px solid ${C.hot}`, borderRadius: 24, padding: '28px 56px', background: C.card }}>
+      <div style={{ fontFamily: 'BC', fontWeight: 800, fontSize: 96, lineHeight: 1, color: C.fg, letterSpacing: 2 }}>PLAYS BEST ON PC</div>
+      <div style={{ fontFamily: 'Barlow', fontWeight: 600, fontSize: 42, color: C.mut }}>Free demo · link in bio</div>
+    </div>
   </AbsoluteFill>
 }

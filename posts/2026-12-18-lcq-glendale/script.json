@@ -1,0 +1,57 @@
+{
+ "engine": "gemini",
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "Roczen": "Rock-zen",
+  "LCQ": "L C Q",
+  "PC": "P C"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Last in his heat. First in the main.",
+   "gap": 0.35
+  },
+  {
+   "key": "lean",
+   "text": "Glendale Supercross. Hunter Lawrence crashes on lap one of his heat.",
+   "gap": 0.25
+  },
+  {
+   "key": "snap",
+   "text": "Twentieth. No ticket to the main event.",
+   "gap": 0.5
+  },
+  {
+   "key": "b1",
+   "text": "So he races the last chance qualifier, and wins it.",
+   "gap": 0.4
+  },
+  {
+   "key": "b2",
+   "text": "That means gate pick nineteen, behind every heat qualifier.",
+   "gap": 0.4
+  },
+  {
+   "key": "b3",
+   "text": "He's fourth into the first turn, and first at the flag.",
+   "gap": 0.4
+  },
+  {
+   "key": "pay",
+   "text": "Ken Roczen second, brother Jett third. His lead grows to seven points.",
+   "gap": 0.5
+  },
+  {
+   "key": "end",
+   "text": "Nobody scripted it. The heats and the LCQ are raced in full.",
+   "gap": 0.4
+  },
+  {
+   "key": "pc",
+   "text": "Free demo in bio. It plays best on PC."
+  }
+ ],
+ "tail": 1.6,
+ "speed": 1.2
+}

@@ -1,0 +1,13 @@
+{
+ "source": "storyfinder, AMA ruleset, world-2027-v1 pack, seed 1, round 6 Glendale (ama-sx), 450 class",
+ "round": 6, "venue": "Glendale",
+ "riders": {
+  "r8": { "name": "Hunter Lawrence", "nat": "AUS", "team": "Honda HRC Progressive", "colors": { "primary": "#e60012", "secondary": "#ffffff" } },
+  "r34": { "name": "Ken Roczen", "nat": "GER", "team": "AWM Fulfillment PMG Suzuki", "colors": { "primary": "#f4d000", "secondary": "#1100ff" } },
+  "r7": { "name": "Jett Lawrence", "nat": "AUS", "team": "Honda HRC Progressive", "colors": { "primary": "#e60012", "secondary": "#ffffff" } }
+ },
+ "heat1": { "position": 20, "lapsCompleted": 1, "dnf": "crash" },
+ "lcq": { "position": 1 },
+ "main": { "field": 22, "gatePick": 19, "startPosition": 4, "position": 1, "podium": ["r8", "r34", "r7"] },
+ "standings": { "before": { "r8": 107, "r7": 105 }, "after": { "r8": 132, "r7": 125 } }
+}
