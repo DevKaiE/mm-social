@@ -7,6 +7,8 @@ script.json: {"engine": "gemini"|"kokoro", "voice": "...", "style": "...", "say"
 - "say" swaps words for the voice only; captions keep the real spelling.
 - gemini: env GEMINI_TOKEN, model env GEMINI_TTS_MODEL or the first model whose name has "tts". Falls back to kokoro
   when the key is missing or the call fails, and says so.
+- elevenlabs: env ELEVENLABS_TOKEN (or ELEVENLABS_API_KEY), voice = voice_id (default Brian), model eleven_multilingual_v2.
+  Falls back to kokoro on a missing key or a failed call.
 - kokoro: env KOKORO_DIR with kokoro.onnx + voices.bin (setup.sh downloads them).
 """
 import base64, json, os, sys, urllib.request
@@ -37,10 +39,26 @@ def gemini(text, voice, style, key, model):
     return np.frombuffer(base64.b64decode(part["data"]), dtype="<i2").astype(np.float32) / 32768
 
 
+def eleven(text, voice, key):
+    body = {"text": text, "model_id": "eleven_multilingual_v2", "voice_settings": {"stability": 0.5, "similarity_boost": 0.75, "style": 0.3}}
+    req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=pcm_24000",
+                                 data=json.dumps(body).encode(), headers={"xi-api-key": key, "Content-Type": "application/json"})
+    return np.frombuffer(urllib.request.urlopen(req, timeout=120).read(), dtype="<i2").astype(np.float32) / 32768
+
+
 def main(script_path, out):
     s = json.load(open(script_path, encoding="utf-8"))
     engine, key = s.get("engine", "gemini"), os.environ.get("GEMINI_TOKEN")
     model = None
+    if engine == "elevenlabs":
+        key = os.environ.get("ELEVENLABS_TOKEN") or os.environ.get("ELEVENLABS_API_KEY")
+        try:
+            if not key:
+                raise RuntimeError("no ElevenLabs key set")
+            return build(s, engine, key, None, out)
+        except Exception as e:  # noqa: BLE001
+            print(f"elevenlabs failed ({e}); using kokoro", file=sys.stderr)
+            return build(s, "kokoro", key, None, out)
     if engine == "gemini":
         try:
             if not key:
@@ -63,13 +81,15 @@ def build(s, engine, key, model, out):
         from kokoro_onnx import Kokoro
         d = os.environ.get("KOKORO_DIR", os.path.expanduser("~/.cache/kokoro"))
         kok = Kokoro(f"{d}/kokoro.onnx", f"{d}/voices.bin")
-    voice = s.get("voice") if s.get("engine", "gemini") == engine and s.get("voice") else ("Charon" if engine == "gemini" else "am_michael")
+    voice = s.get("voice") if s.get("engine", "gemini") == engine and s.get("voice") else {"gemini": "Charon", "elevenlabs": "nPczCjzI2devNBz1zQrb"}.get(engine, "am_michael")
     parts, meta, t = [np.zeros(int(0.2 * SR), np.float32)], [], 0.2
     for line in s["lines"]:
         spoken = line["text"]
         for a, b in s.get("say", {}).items():
             spoken = spoken.replace(a, b)
-        if engine == "gemini":
+        if engine == "elevenlabs":
+            a = np.trim_zeros(eleven(spoken, voice, key), "fb")
+        elif engine == "gemini":
             a = gemini(spoken, voice, s.get("style", ""), key, model)
         else:
             a, _ = kok.create(spoken, voice=voice, speed=s.get("speed", 1.12), lang="en-us" if voice[0] == "a" else "en-gb")
