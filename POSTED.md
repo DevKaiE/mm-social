@@ -9,3 +9,4 @@
 - 2026-12-18 reel junior outgrows your team (move-up drive) https://www.instagram.com/reel/DhEUTsrNwev/ posts/2026-12-18-junior-outgrows
 - 2026-12-18 07:52 Fri image race numbers (small details) https://www.instagram.com/p/DhFJ9BMjZiG/ posts/2026-12-18-race-numbers
 - Reel sample (not posted): bike R&D diminishing returns (too numeric, Kai rejected the style)
+- 2026-12-18 reel supercross title lost in a heat race (world 2027 pack, AMA seed 10) https://www.instagram.com/reel/DhFKvBLBgCa/ posts/2026-12-18-sx-heat-race
