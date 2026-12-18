@@ -100,18 +100,20 @@ export const Captions: React.FC<{ endKey: string }> = ({ endKey }) => {
   </div>
 }
 
-/** Closing card. Every reel ends on it (Kai, 2026-12-18): the "plays best on PC" badge is required, because many
- *  people open the browser demo on a phone and few download it. Keep it on screen for at least 2.5 s. */
+/** Small "Plays best on PC" notice at the top, on screen for the whole reel (Kai, 2026-12-18: many people open the
+ *  browser demo on a phone and few download it). Every reel renders it once, at the root, above all scenes. */
+export const PcNotice = () =>
+  <div style={{ position: 'absolute', top: 196, left: 70, display: 'flex', alignItems: 'center', gap: 14, padding: '8px 22px',
+    borderRadius: 999, background: C.card, border: `2px solid ${C.hot}`, fontFamily: 'Barlow', fontWeight: 600, fontSize: 32, color: C.fg }}>
+    <span style={{ color: C.hot }}>●</span>Plays best on PC · free demo
+  </div>
+
+/** The closing card; fades in after `delay` frames of the scene. */
 export const EndCard: React.FC<{ line: string; delay?: number }> = ({ line, delay = 0 }) => {
   const p = useIn(delay)
-  const pc = useIn(delay + 8)
   return <AbsoluteFill style={{ background: C.bg, opacity: p, alignItems: 'center', justifyContent: 'center', gap: 36 }}>
     <div style={{ fontFamily: 'BC', fontWeight: 800, fontSize: 170, lineHeight: 0.9, color: C.hot, textAlign: 'center' }}>MOTOCROSS<br />MANAGER</div>
     <div style={{ fontFamily: 'Barlow', fontWeight: 600, fontSize: 50, color: C.fg, textAlign: 'center', maxWidth: 860 }}>{line}</div>
-    <div style={{ opacity: pc, transform: `scale(${0.9 + 0.1 * pc})`, marginTop: 24, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10,
-      border: `6px solid ${C.hot}`, borderRadius: 24, padding: '28px 56px', background: C.card }}>
-      <div style={{ fontFamily: 'BC', fontWeight: 800, fontSize: 96, lineHeight: 1, color: C.fg, letterSpacing: 2 }}>PLAYS BEST ON PC</div>
-      <div style={{ fontFamily: 'Barlow', fontWeight: 600, fontSize: 42, color: C.mut }}>Free demo · link in bio</div>
-    </div>
+    <div style={{ fontFamily: 'Barlow', fontWeight: 600, fontSize: 44, color: C.mut }}>Free demo · link in bio</div>
   </AbsoluteFill>
 }

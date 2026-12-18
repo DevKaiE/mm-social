@@ -2,7 +2,7 @@
 // Data: data/lcq-glendale-seed1.json from the story finder; every number is from the sim.
 import React from 'react'
 import { AbsoluteFill, Audio, staticFile, useCurrentFrame } from 'remotion'
-import { C, Captions, EndCard, Fonts, Head, Row, Scene, Tween, f, useIn } from '../components'
+import { C, Captions, EndCard, Fonts, Head, PcNotice, Row, Scene, Tween, f, useIn } from '../components'
 import d from '../data/lcq-glendale-seed1.json'
 
 type Rider = { name: string; nat: string; team: string; colors: { primary: string; secondary: string } }
@@ -73,4 +73,5 @@ export const Reel: React.FC = () => <AbsoluteFill style={{ background: C.bg }}>
   <Scene k="end" until="pc"><Head text="Nobody scripted it" sub={SUB} /><Night upTo={3} /></Scene>
   <Scene k="pc"><EndCard line="Every heat is a real race." /></Scene>
   <Captions endKey="pc" />
+  <PcNotice />
 </AbsoluteFill>
