@@ -45,7 +45,7 @@ Pick the one with a turn in it (a snapback), not just a big number.
 
 **Worlds** (Kai, 2026-12-18): mix the built-in world (made-up names, all in the demo) and the world 2027 data pack
 (real riders and teams). A reel on the pack says so in the caption, and that the pack is **not in the demo**.
-Used already: seed 7 world 450 (title race, `examples/`); seed 10 AMA 450 on the pack (heat-race injury).
+Used already: seed 7 world 450 (title race, `examples/`); seed 10 AMA 450 on the pack (heat-race injury); seed 3 AMA on the pack (Jett Lawrence pre-contract chain, market).
 
 ## 2. Script: the triple hook (Kallaway)
 

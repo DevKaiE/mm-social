@@ -10,3 +10,4 @@
 - 2026-12-18 07:52 Fri image race numbers (small details) https://www.instagram.com/p/DhFJ9BMjZiG/ posts/2026-12-18-race-numbers
 - Reel sample (not posted): bike R&D diminishing returns (too numeric, Kai rejected the style)
 - 2026-12-18 reel supercross title lost in a heat race (world 2027 pack, AMA seed 10) https://www.instagram.com/reel/DhFKvBLBgCa/ posts/2026-12-18-sx-heat-race
+- 2026-12-18 reel champion's transfer sets off a chain of moves (world 2027 pack, AMA seed 3) https://www.instagram.com/reel/DhFNmbvhEK1/ posts/2026-12-18-market-chain
