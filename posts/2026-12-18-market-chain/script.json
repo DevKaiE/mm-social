@@ -1,0 +1,46 @@
+{
+ "engine": "gemini",
+ "style": "Read this like a calm, dry motocross commentator telling paddock gossip, a little wry",
+ "say": {
+  "Savatgy": "Sav-at-gee",
+  "Husqvarna": "Husk-varna",
+  "Deegan": "Dee-gun",
+  "250": "two-fifty"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "You can win Supercross and still lose your rider.",
+   "gap": 0.3
+  },
+  {
+   "key": "lean",
+   "text": "Jett Lawrence led it for Honda from the first round to the last.",
+   "gap": 0.25
+  },
+  {
+   "key": "snap",
+   "text": "Then he signed with Suzuki for next year.",
+   "gap": 0.6
+  },
+  {
+   "key": "b1",
+   "text": "Honda's answer: Cole Davies, twenty, from Yamaha's 250 team.",
+   "gap": 0.5
+  },
+  {
+   "key": "b2",
+   "text": "Then the seats kept moving. Deegan to Husqvarna, Webb to Suzuki, Anderson to Ducati, Savatgy to Yamaha.",
+   "gap": 0.5
+  },
+  {
+   "key": "pay",
+   "text": "Six riders, five teams, one signature.",
+   "gap": 0.6
+  },
+  {
+   "key": "end",
+   "text": "Every team in Motocross Manager shops for next year. Yours too."
+  }
+ ]
+}

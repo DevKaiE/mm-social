@@ -1,0 +1,224 @@
+{
+ "seed": 3,
+ "ruleset": "ama",
+ "pack": "packs/world-2027-v1.json",
+ "sxRounds": 17,
+ "jettRanks": [
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "sxGap": 23,
+ "riders": {
+  "r7": {
+   "name": "Jett Lawrence",
+   "age": 24,
+   "nat": "AUS",
+   "team": "Honda HRC Progressive",
+   "colors": {
+    "primary": "#e60012",
+    "secondary": "#ffffff"
+   },
+   "isPlayer": false
+  },
+  "r15": {
+   "name": "Cole Davies",
+   "age": 20,
+   "nat": "NZL",
+   "team": "Monster Energy Yamaha Star Racing",
+   "colors": {
+    "primary": "#1239a0",
+    "secondary": "#000000"
+   },
+   "isPlayer": false
+  },
+  "r22": {
+   "name": "Haiden Deegan",
+   "age": 22,
+   "nat": "USA",
+   "team": "Monster Energy Yamaha Star Racing",
+   "colors": {
+    "primary": "#1239a0",
+    "secondary": "#000000"
+   },
+   "isPlayer": false
+  },
+  "r26": {
+   "name": "Cooper Webb",
+   "age": 32,
+   "nat": "USA",
+   "team": "Rocky Mountain ATV/MC Team Tedder Husqvarna",
+   "colors": {
+    "primary": "#1239a0",
+    "secondary": "#ffffff"
+   },
+   "isPlayer": false
+  },
+  "r35": {
+   "name": "Jason Anderson",
+   "age": 34,
+   "nat": "USA",
+   "team": "AWM Fulfillment PMG Suzuki",
+   "colors": {
+    "primary": "#f4d000",
+    "secondary": "#1100ff"
+   },
+   "isPlayer": false
+  },
+  "r29": {
+   "name": "Joey Savatgy",
+   "age": 33,
+   "nat": "USA",
+   "team": "Troy Lee Designs Red Bull Ducati Factory Racing",
+   "colors": {
+    "primary": "#cc0000",
+    "secondary": "#fff700"
+   },
+   "isPlayer": false
+  }
+ },
+ "moves": [
+  {
+   "riderId": "r15",
+   "classId": "450",
+   "fromTeam": "Monster Energy Yamaha Star Racing",
+   "team": "Honda HRC Progressive",
+   "finalPosition": null
+  },
+  {
+   "riderId": "r22",
+   "classId": "450",
+   "fromTeam": "Monster Energy Yamaha Star Racing",
+   "team": "Rocky Mountain ATV/MC Team Tedder Husqvarna",
+   "finalPosition": 3
+  },
+  {
+   "riderId": "r26",
+   "classId": "450",
+   "fromTeam": "Rocky Mountain ATV/MC Team Tedder Husqvarna",
+   "team": "AWM Fulfillment PMG Suzuki",
+   "finalPosition": 15
+  },
+  {
+   "riderId": "r35",
+   "classId": "450",
+   "fromTeam": "AWM Fulfillment PMG Suzuki",
+   "team": "Troy Lee Designs Red Bull Ducati Factory Racing",
+   "finalPosition": 24
+  },
+  {
+   "riderId": "r7",
+   "classId": "450",
+   "fromTeam": "Honda HRC Progressive",
+   "team": "AWM Fulfillment PMG Suzuki",
+   "finalPosition": 1
+  },
+  {
+   "riderId": "r29",
+   "classId": "450",
+   "fromTeam": "Troy Lee Designs Red Bull Ducati Factory Racing",
+   "team": "Monster Energy Yamaha Star Racing",
+   "finalPosition": 11
+  }
+ ],
+ "colors": {
+  "Monster Energy Yamaha Star Racing": {
+   "primary": "#1239a0",
+   "secondary": "#000000"
+  },
+  "Monster Energy Pro Circuit Kawasaki": {
+   "primary": "#54b948",
+   "secondary": "#ffffff"
+  },
+  "Red Bull KTM Factory Racing": {
+   "primary": "#ff6600",
+   "secondary": "#1e2a5a"
+  },
+  "Honda HRC Progressive": {
+   "primary": "#e60012",
+   "secondary": "#ffffff"
+  },
+  "Rick Ware Racing ClubMX Yamaha": {
+   "primary": "#ea0b2a",
+   "secondary": "#43bce6"
+  },
+  "Rocky Mountain ATV/MC Team Tedder Husqvarna": {
+   "primary": "#1239a0",
+   "secondary": "#ffffff"
+  },
+  "AWM Fulfillment PMG Suzuki": {
+   "primary": "#f4d000",
+   "secondary": "#1100ff"
+  },
+  "Quad Lock Honda": {
+   "primary": "#fe0000",
+   "secondary": "#2261ae"
+  },
+  "Troy Lee Designs Red Bull Ducati Factory Racing": {
+   "primary": "#cc0000",
+   "secondary": "#fff700"
+  },
+  "Monster Energy Kawasaki": {
+   "primary": "#54b948",
+   "secondary": "#111111"
+  },
+  "5.11 Triumph Factory Racing": {
+   "primary": "#111111",
+   "secondary": "#ffffff"
+  },
+  "ISRT Kawasaki": {
+   "primary": "#000000",
+   "secondary": "#54b948"
+  },
+  "Champion Tool Storage KMR KTM": {
+   "primary": "#0999d7",
+   "secondary": "#ff4900"
+  },
+  "AEO Powersports Husqvarna Racing": {
+   "primary": "#000000",
+   "secondary": "#ffffff"
+  },
+  "Dirt Legal Dirt Bike Depot KTM": {
+   "primary": "#ff6600",
+   "secondary": "#111111"
+  },
+  "HBI Werks Triumph Bridgestone Racing": {
+   "primary": "#111111",
+   "secondary": "#f2c400"
+  },
+  "Liqui Moly Beta Racing": {
+   "primary": "#d71920",
+   "secondary": "#ffffff"
+  },
+  "ROKiT Partzilla PRMX Yamaha": {
+   "primary": "#1239a0",
+   "secondary": "#ff5a00"
+  },
+  "Toyota of Redlands BarX Husqvarna": {
+   "primary": "#1239a0",
+   "secondary": "#f2c400"
+  },
+  "Test Racing": {
+   "primary": "#d92d20",
+   "secondary": "#ffffff"
+  },
+  "Heartbeat Hot Sauce Solitaire Yamaha": {
+   "primary": "#1239a0",
+   "secondary": "#e5e7eb"
+  }
+ }
+}
