@@ -1,0 +1,17 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {"stability": 0.4, "style": 0.35, "use_speaker_boost": true},
+ "say": {"No. 1": "number one"},
+ "lines": [
+  {"key": "hook", "text": "A rider weighs over ten things before he signs. Money is just one.", "gap": 0},
+  {"key": "lean", "text": "And it stops counting at some point. Pay double and he won't care twice as much.", "gap": 0},
+  {"key": "b1", "text": "He looks at the bike, your team's name, and whether he gets the No. 1 seat.", "gap": 0},
+  {"key": "b2", "text": "Raced for you before, or loves the brand? That pulls him your way.", "gap": 0},
+  {"key": "snap", "text": "But promise him less than his results earned, and your offer drops.", "gap": 0},
+  {"key": "b3", "text": "Too good for your class? He wants the one above.", "gap": 0},
+  {"key": "pay", "text": "Every part shows up in the offer, so you see exactly why he said no.", "gap": 0},
+  {"key": "end", "text": "Free demo's in bio. It plays best on PC.", "gap": 0}
+ ]
+}
