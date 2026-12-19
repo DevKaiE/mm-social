@@ -1,0 +1,128 @@
+{
+ "source": "storyfinder, AMA ruleset, world-2027-v1 pack, seed 1, ama-sx 450",
+ "H": "r8",
+ "J": "r7",
+ "riders": {
+  "r8": {
+   "name": "Hunter Lawrence",
+   "nat": "AUS",
+   "team": "Honda HRC",
+   "colors": {
+    "primary": "#e60012",
+    "secondary": "#ffffff"
+   }
+  },
+  "r7": {
+   "name": "Jett Lawrence",
+   "nat": "AUS",
+   "team": "Honda HRC",
+   "colors": {
+    "primary": "#e60012",
+    "secondary": "#ffffff"
+   }
+  }
+ },
+ "points": {
+  "r8": [
+   25,
+   39,
+   61,
+   83,
+   108,
+   126,
+   148,
+   166,
+   191,
+   213,
+   235,
+   257,
+   279,
+   297,
+   305,
+   330,
+   352
+  ],
+  "r7": [
+   14,
+   36,
+   61,
+   86,
+   108,
+   128,
+   146,
+   171,
+   171,
+   196,
+   212,
+   237,
+   262,
+   287,
+   312,
+   328,
+   346
+  ]
+ },
+ "podium": {
+  "r8": [
+   true,
+   false,
+   true,
+   true,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   true,
+   true
+  ],
+  "r7": [
+   false,
+   true,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false,
+   false,
+   true,
+   false,
+   true,
+   true,
+   true,
+   true,
+   false,
+   false
+  ]
+ },
+ "wins": {
+  "r8": 5,
+  "r7": 6
+ },
+ "venues": [
+  "anaheim-1",
+  "san-diego",
+  "anaheim-2",
+  "san-antonio",
+  "tampa",
+  "glendale",
+  "detroit",
+  "arlington",
+  "daytona",
+  "indianapolis",
+  "seattle",
+  "foxborough",
+  "baltimore",
+  "east-rutherford",
+  "pittsburgh",
+  "denver",
+  "salt-lake-city"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": { "stability": 0.4, "style": 0.35, "use_speaker_boost": true },
+ "say": { "PC": "P C" },
+ "lines": [
+  { "key": "hook", "text": "Same team, same bike, brothers. Only one gets the supercross title.", "gap": 0 },
+  { "key": "lean", "text": "Seventeen rounds. The points lead changed hands seven times.", "gap": 0 },
+  { "key": "snap", "text": "Jett won six rounds. Hunter won five.", "gap": 0 },
+  { "key": "b1", "text": "But Jett missed the podium seven times. Hunter, only four.", "gap": 0 },
+  { "key": "b2", "text": "Final round, Salt Lake City. Hunter led by two.", "gap": 0 },
+  { "key": "pay", "text": "He finished second. Jett was fourth. Six points.", "gap": 0 },
+  { "key": "end", "text": "Same bike. Consistency beat wins.", "gap": 0 },
+  { "key": "pc", "text": "Free demo in bio. It plays best on PC.", "gap": 0 }
+ ]
+}
