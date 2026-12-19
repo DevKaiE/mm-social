@@ -1,0 +1,17 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": { "stability": 0.4, "style": 0.35, "use_speaker_boost": true },
+ "say": { "Roczen": "Rock-zen", "LCQ": "L C Q", "PC": "P C" },
+ "lines": [
+  { "key": "hook", "text": "Last in his heat at Glendale. First in the main.", "gap": 0 },
+  { "key": "lean", "text": "Hunter Lawrence crashes on lap one. Twentieth, no ticket to the main.", "gap": 0 },
+  { "key": "snap", "text": "So he wins the last chance qualifier.", "gap": 0 },
+  { "key": "b1", "text": "Gate pick nineteen, behind every heat qualifier.", "gap": 0 },
+  { "key": "b2", "text": "Fourth into turn one. First at the flag.", "gap": 0 },
+  { "key": "pay", "text": "Roczen second, brother Jett third.", "gap": 0 },
+  { "key": "end", "text": "Nobody scripted it. Every heat is raced in full.", "gap": 0 },
+  { "key": "pc", "text": "Free demo in bio. It plays best on PC.", "gap": 0 }
+ ]
+}
