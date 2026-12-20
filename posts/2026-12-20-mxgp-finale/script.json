@@ -1,0 +1,57 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "Febvre": "Febv",
+  "Herlings": "Herlings",
+  "MXGP": "M X G P"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Could Febvre lose a thirty point MXGP lead in one round? I simulated it.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "He was thirty clear going into the final round. Herlings had once been sixty-eight back.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "But Febvre crashed one round early, and he missed the finale.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "Zero points for him, so Herlings needed thirty-one to take the title.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "It was wet in Payerne, and Herlings started twelfth.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "He charged all the way to the win, and he took the title by four points.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "Nobody scripted it. The sim just ran.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

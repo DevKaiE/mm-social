@@ -1,0 +1,56 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "bm_george",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Could Febvre lose a thirty point MXGP lead in one round? I simulated it.",
+   "start": 0.2,
+   "dur": 5.31
+  },
+  {
+   "key": "lean",
+   "text": "He was thirty clear going into the final round. Herlings had once been sixty-eight back.",
+   "start": 5.51,
+   "dur": 5.31
+  },
+  {
+   "key": "snap",
+   "text": "But Febvre crashed one round early, and he missed the finale.",
+   "start": 10.82,
+   "dur": 3.48
+  },
+  {
+   "key": "b1",
+   "text": "Zero points for him, so Herlings needed thirty-one to take the title.",
+   "start": 14.3,
+   "dur": 4.18
+  },
+  {
+   "key": "b2",
+   "text": "It was wet in Payerne, and Herlings started twelfth.",
+   "start": 18.48,
+   "dur": 3.11
+  },
+  {
+   "key": "b3",
+   "text": "He charged all the way to the win, and he took the title by four points.",
+   "start": 21.6,
+   "dur": 4.5
+  },
+  {
+   "key": "close",
+   "text": "Nobody scripted it. The sim just ran.",
+   "start": 26.1,
+   "dur": 2.62
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "start": 28.72,
+   "dur": 3.18
+  }
+ ],
+ "total": 33.5
+}
