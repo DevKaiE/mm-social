@@ -1,0 +1,43 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35,
+  "use_speaker_boost": true
+ },
+ "say": {},
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Miss all six sponsor targets and they won't renew. Who sets them?",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Your reputation does. Three sponsors, each with its own targets.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "The better your rank, the harder they ask. A top team needs podiums. A weak one, top tens.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "You see every target before you sign. Hit one, you earn a bonus.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "Miss them all, and your reputation drops.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}
