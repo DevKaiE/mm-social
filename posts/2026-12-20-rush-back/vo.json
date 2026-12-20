@@ -1,0 +1,62 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "bm_george",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Would you let Haiden Deegan race hurt? It cost him the outdoors.",
+   "start": 0.2,
+   "dur": 3.63
+  },
+  {
+   "key": "lean",
+   "text": "He crashed in the Pittsburgh main and was out for three rounds,",
+   "start": 3.83,
+   "dur": 3.5
+  },
+  {
+   "key": "snap",
+   "text": "but two weeks later he wanted Salt Lake, and his team said yes.",
+   "start": 7.33,
+   "dur": 3.93
+  },
+  {
+   "key": "b1",
+   "text": "He rode to seventh for fourteen points,",
+   "start": 11.25,
+   "dur": 2.45
+  },
+  {
+   "key": "b2",
+   "text": "and he took the knock with him to Fox Raceway.",
+   "start": 13.7,
+   "dur": 2.65
+  },
+  {
+   "key": "b3",
+   "text": "He went down again in the first moto, and three outdoor rounds went by with zero points.",
+   "start": 16.35,
+   "dur": 5.5
+  },
+  {
+   "key": "b4",
+   "text": "By the time he was back on the podium at High Point, it was too late. He finished fifth.",
+   "start": 21.85,
+   "dur": 5.1
+  },
+  {
+   "key": "close",
+   "text": "In the game, your rider asks, and you decide.",
+   "start": 26.95,
+   "dur": 2.92
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "start": 29.87,
+   "dur": 3.18
+  }
+ ],
+ "total": 34.65
+}
