@@ -1,0 +1,17 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {"stability": 0.4, "style": 0.35},
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {"Kruger": "Kroo-ger", "Supermini": "Supermini"},
+ "lines": [
+  {"key": "hook", "text": "He never won an amateur title. Five years later he was a pro champion.", "gap": 0},
+  {"key": "lean", "text": "Marco Kruger was twelve, and ninth at the amateur nationals.", "gap": 0},
+  {"key": "snap", "text": "But he kept climbing: second at Supermini, second again at Schoolboy.", "gap": 0},
+  {"key": "b1", "text": "At seventeen he turned pro, and won the outdoor title by a hundred and seven points.", "gap": 0},
+  {"key": "b2", "text": "He lost the Supercross one by eight.", "gap": 0},
+  {"key": "close", "text": "In the game, the next champion might still be twelve.", "gap": 0},
+  {"key": "end", "text": "Free demo in bio. It plays best on PC.", "gap": 0}
+ ]
+}
