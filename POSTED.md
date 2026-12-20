@@ -18,3 +18,4 @@
 - 2026-12-19 07:52 slot (motocross fans, seed story) reel last in heat, first in main: Hunter Lawrence LCQ -> Glendale win (world 2027 pack, AMA seed 1; George one take) https://www.instagram.com/reel/DhIBKtQMQur/ posts/2026-12-19-lcq-glendale
 - 2026-12-19 15:52 slot (management fans, mechanic; published 18:20 UTC) reel what a rider weighs in an offer (salary cap, bike, reputation, seat, bonds, ambitions, outgrown class; George one take) https://www.instagram.com/reel/DhI9OmqBW8i/ posts/2026-12-19-negotiation
 - 2026-12-20 reel brothers Hunter vs Jett Lawrence 450 SX title, won by 6 despite fewer wins (world 2027 pack, AMA seed 1; George one take) https://www.instagram.com/reel/DhKhf4uhVSv/ posts/2026-12-19-brothers-title
+- 2026-12-20 07:52 slot (management fans, mechanic) reel sponsor targets set by reputation rank (George one take) https://www.instagram.com/reel/DhKhkfKvxTm/ posts/2026-12-20-sponsor-targets
