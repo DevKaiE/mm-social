@@ -1,0 +1,60 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "Hermans": "Her-mans",
+  "Bauer": "Bow-er",
+  "Wout": "Vowt",
+  "EMX125": "E M X one twenty-five",
+  "EMX250": "E M X two-fifty",
+  "Teutschenthal": "Toitchen-tal"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Could a crash in qualifying cost a 250 title? It did, by seven points.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "With ten rounds left, Wout Hermans led his Kawasaki teammate by fifty-six.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "Then he crashed in qualifying, and missed two rounds.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "Ricardo Bauer took the lead, and kept it.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Hermans came up through EMX125 and won EMX250. Bauer never won either.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "Hermans won the last round, and still lost by seven points.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "Twenty rounds. Seven points.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}
