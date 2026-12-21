@@ -27,3 +27,4 @@
 - 2026-12-21 reel gate pick: moto 2 gate follows moto 1, Lucas Coenen gate 30 wins Washougal moto 2 (AMA seed 2) posts/2026-12-21-gate-pick (made, NOT published)
 - 2026-12-21 reels made, NOT published (Kokoro bm_george, ElevenLabs key 401): jett-last-night (AMA seed 9, Jett beats Webb by 6 on the last night; replaced the made-up-name Santoro reel, Kai: generated names don't get views), deegan-one-point (AMA seed 4, 450 SX by 1 point), contract-clauses (championship clause), data-packs (packs are JSON + in-game editor). Plus gate-pick.
 - 2026-12-21 10:21 Brussels reel gate pick https://www.instagram.com/reel/DhNJOWshuMm/ posts/2026-12-21-gate-pick (Kai OK'd the five; rest scheduled 11:15 contract-clauses, 12:10 deegan-one-point, 13:05 data-packs, 14:00 jett-last-night)
+- 2026-12-21 11:15 Brussels reel contract clauses https://www.instagram.com/reel/DhNPc-UoPZ4/ posts/2026-12-21-contract-clauses
