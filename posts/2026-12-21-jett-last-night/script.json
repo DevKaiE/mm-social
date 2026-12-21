@@ -8,43 +8,42 @@
  },
  "style": "Read this like a calm, dry motocross commentator, building a little tension",
  "say": {
-  "Santoro": "Santoro",
-  "Nakano": "Nakano"
+  "Jett": "Jet"
  },
  "lines": [
   {
    "key": "hook",
-   "text": "Thirty-six points clear, two rounds left. Then one crash cost him the title.",
+   "text": "Could Jett Lawrence win the supercross title from four points down on the last night? In my sim, he did.",
    "gap": 0
   },
   {
    "key": "lean",
-   "text": "Andrea Santoro had led the 250 championship since round eight, and Brady Murray was closing in every week.",
+   "text": "Cooper Webb had led for five straight rounds, and went into Salt Lake City four points ahead.",
    "gap": 0
   },
   {
    "key": "snap",
-   "text": "But at Nakano, Santoro crashed in the qualifying race, and he was out for five rounds.",
+   "text": "But Jett won the main event, and Webb missed the podium.",
    "gap": 0
   },
   {
    "key": "b1",
-   "text": "That's two rounds with no points.",
+   "text": "Jett had led for six rounds in the middle of the season, then trailed for six.",
    "gap": 0
   },
   {
    "key": "b2",
-   "text": "Murray finished second that night, and he took the lead.",
+   "text": "Four points behind became six points clear.",
    "gap": 0
   },
   {
    "key": "b3",
-   "text": "By the finale, he was seventy points clear.",
+   "text": "Jett was champion by six points.",
    "gap": 0
   },
   {
    "key": "close",
-   "text": "In the game, a crash in qualifying counts too.",
+   "text": "In the game, everything can change on the last night.",
    "gap": 0
   },
   {

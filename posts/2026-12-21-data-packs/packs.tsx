@@ -1,4 +1,4 @@
-// Reel: data packs (§3.3): the world is JSON, packs merge by id, can remove ids.
+// Reel: data packs + in-game editor (§3.3): the world is JSON, packs merge by id, can remove ids.
 import React from 'react'
 import { AbsoluteFill, Audio, staticFile } from 'remotion'
 import { C, Captions, Count, EndCard, Fonts, Head, LineChart, PcNotice, Row, Scene, Tween, f, useIn } from '../components'
@@ -25,8 +25,8 @@ export const Reel: React.FC = () => <AbsoluteFill style={{ background: C.bg }}>
   <Scene k="lean" until="snap"><Head text="Everything is data" sub="Open it, read it" /><Card i={0} top={700} label="Riders" value="JSON" /><Card i={1} top={880} label="Teams and tracks" value="JSON" /><Card i={2} top={1060} label="Points tables" value="JSON" /></Scene>
   <Scene k="snap" until="b1"><Head text="Add a class or series" color={C.hot} sub="No rebuild" /><Code top={700} height={420} lines={['"rulesets": [', '  { "id": "my-series",', '    "classes": [ ... ] }', ']']} /></Scene>
   <Scene k="b1" until="b2"><Head text="Only what changes" sub="Merged by id" /><Card i={0} top={700} label="Built-in world" sub="Everything else" value="Base" /><Card i={1} top={900} label="Your pack" sub="Your changes" value="+ yours" color={C.good} /></Scene>
-  <Scene k="b2" until="b3"><Head text="Take things out" sub="Remove by id" /><Code top={700} height={300} lines={['"remove": {', '  "venues": [ "old-track" ]', '}']} /></Scene>
-  <Scene k="b3" until="close"><Head text="One engine" sub="Same rules, different worlds" /><Card i={0} top={700} label="Supercross" sub="AMA ruleset" value="Pack" /><Card i={1} top={900} label="Grand Prix" sub="MXGP ruleset" value="Pack" /></Scene>
+  <Scene k="b2" until="b3"><Head text="The built-in editor" color={C.hot} sub="Make a pack in the game" /><Card i={0} top={700} label="Problems" sub="Listed as you work" value="Live" color={C.warn} /><Card i={1} top={900} label="Undo and redo" sub="Every change saved" value="Yes" color={C.good} /><Card i={2} top={1100} label="Field help" sub="On every value" value="Built in" /></Scene>
+  <Scene k="b3" until="close"><Head text="One click install" sub="Draft to pack" /><Card i={0} top={700} label="Draft" sub="Your changes" value="Editor" /><Card i={1} top={900} label="Installed pack" sub="Pick it in a new game" value="Ready" color={C.good} /></Scene>
   <Scene k="close" until="end"><Head text="Build your own world" /><Card i={0} top={700} label="Your series" value="Your rules" color={C.hot} /></Scene>
   <Scene k="end"><Head text="Free demo" sub="Make a world" /><EndCard line="Plays best on PC." delay={f(1.2)} /></Scene>
   <PcNotice />
