@@ -1,0 +1,17 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {"stability": 0.4, "style": 0.35},
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {"Sexton": "Sexton", "Coenen": "Koonen", "Marchbanks": "Marchbanks", "Davies": "Davies"},
+ "lines": [
+  {"key": "hook", "text": "Suzuki signed two stars and lost one. Here's what that did to six teams.", "gap": 0},
+  {"key": "lean", "text": "Chase Sexton came from Quad Lock Honda, and Sacha Coenen came from KTM,", "gap": 0},
+  {"key": "snap", "text": "but Suzuki's own Cullin Park left for Yamaha Star.", "gap": 0},
+  {"key": "b1", "text": "Yamaha Star lost Justin Cooper to Kawasaki, so it promoted its 250 champion, Cole Davies, to the four-fifty.", "gap": 0},
+  {"key": "b2", "text": "Kawasaki lost Garrett Marchbanks to Beta Racing.", "gap": 0},
+  {"key": "close", "text": "In the game, every seat that opens pulls another rider with it.", "gap": 0},
+  {"key": "end", "text": "Free demo in bio. It plays best on PC.", "gap": 0}
+ ]
+}

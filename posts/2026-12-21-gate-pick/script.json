@@ -1,0 +1,18 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {"stability": 0.4, "style": 0.35},
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {"Coenen": "Koonen", "Washougal": "Washoogal", "Lawrence": "Lawrence"},
+ "lines": [
+  {"key": "hook", "text": "Crash in moto one and you pick last in moto two. Can you still win?", "gap": 0},
+  {"key": "lean", "text": "At Washougal, Lucas Coenen took the holeshot, crashed, and finished thirtieth,", "gap": 0},
+  {"key": "snap", "text": "so he picked gate thirty for moto two. And he won it.", "gap": 0},
+  {"key": "b1", "text": "The gate only gives a small bonus. The rider's starts and the engine count for a lot more,", "gap": 0},
+  {"key": "b2", "text": "so he was twelfth into the first corner, and rode through the field from there.", "gap": 0},
+  {"key": "b3", "text": "The two Lawrences had the best gates, and they finished second and third.", "gap": 0},
+  {"key": "close", "text": "In the game, a crash costs you the gate, but it doesn't cost you the race.", "gap": 0},
+  {"key": "end", "text": "Free demo in bio. It plays best on PC.", "gap": 0}
+ ]
+}
