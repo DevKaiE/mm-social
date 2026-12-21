@@ -1,0 +1,56 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "Santoro": "Santoro",
+  "Nakano": "Nakano"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Thirty-six points clear, two rounds left. Then one crash cost him the title.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Andrea Santoro had led the 250 championship since round eight, and Brady Murray was closing in every week.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "But at Nakano, Santoro crashed in the qualifying race, and he was out for five rounds.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "That's two rounds with no points.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Murray finished second that night, and he took the lead.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "By the finale, he was seventy points clear.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "In the game, a crash in qualifying counts too.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

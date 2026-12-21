@@ -1,0 +1,7 @@
+The real 2027 world isn't built into the game. It's one file, and you can write your own.
+
+Riders, teams, tracks and points tables all live in data files. A pack only holds what changes, merges over the built-in world by id, and can remove things too. Supercross and Grand Prix run on one engine. The 2027 pack shown here is not in the demo.
+
+Free demo in bio, you get the whole first season. It plays best on PC, so grab it on your computer. Full game from $4.
+
+#MotocrossManager #Motocross #Supercross #ManagementGame #IndieGame

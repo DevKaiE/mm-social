@@ -1,0 +1,53 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {},
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Half the rounds, half the salary? Not quite, and the good riders say no.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "A supercross-only rider races fewer rounds, so he asks for less, but never under half.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "You still pay him every round, and the better ones won't take the deal.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "You save on parts and travel for the rounds he skips.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "The more ambitious he is, the more it counts against your offer.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "Two riders can share one seat, one for supercross, one for outdoors.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "In the game, a contract is a seat, a salary, and clauses.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "Deegan": "Deegan",
+  "Haiden": "Hayden",
+  "Lawrence": "Lawrence"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Could Haiden Deegan beat Hunter Lawrence by one point? In my sim, he did.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Hunter led the supercross title for fourteen of seventeen rounds, and never by more than fifteen points.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "But in Salt Lake City, Deegan finished third, and Hunter missed the podium.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "Hunter had gone in one point ahead.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "The lead changed hands five times that season.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "Deegan was champion by one point.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "In the game, a title can come down to one place on the last night.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

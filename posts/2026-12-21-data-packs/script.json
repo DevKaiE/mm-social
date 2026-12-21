@@ -1,0 +1,55 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "JSON": "jay son"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "The real 2027 world isn't built into the game. It's one file, and you can write your own.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Riders, teams, tracks, points tables. It all lives in data files.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "So you can add a new class, or a whole series, without rebuilding the game.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "A pack only holds what changes. The rest comes from the built-in world.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "It can take things out, too, like a rider or a venue.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "Supercross and Grand Prix run on one engine.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "Build your own world.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}
