@@ -1,0 +1,56 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "bm_george",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Could Sacha Coenen crash out of the last round and still win the title? I simulated it.",
+   "start": 0.2,
+   "dur": 5.23
+  },
+  {
+   "key": "lean",
+   "text": "He went in twenty-three points clear. Moto one, lap seventeen, he crashes. Zero points.",
+   "start": 5.43,
+   "dur": 5.78
+  },
+  {
+   "key": "snap",
+   "text": "It gets worse. Last in the field means the last gate, so he starts moto two from twenty-eighth.",
+   "start": 11.21,
+   "dur": 5.89
+  },
+  {
+   "key": "b1",
+   "text": "Cole Davies won moto one, and now he's two points clear.",
+   "start": 17.1,
+   "dur": 3.84
+  },
+  {
+   "key": "b2",
+   "text": "Coenen wins moto two by fourteen seconds.",
+   "start": 20.94,
+   "dur": 3.11
+  },
+  {
+   "key": "b3",
+   "text": "Davies finishes second, and still loses the title by one point.",
+   "start": 24.05,
+   "dur": 4.1
+  },
+  {
+   "key": "close",
+   "text": "Twenty-three points gone in a single moto. One left.",
+   "start": 28.15,
+   "dur": 3.48
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "start": 31.62,
+   "dur": 3.18
+  }
+ ],
+ "total": 36.4
+}

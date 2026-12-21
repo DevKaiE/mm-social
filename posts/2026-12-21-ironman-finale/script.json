@@ -1,0 +1,58 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "Coenen": "Koo-nen",
+  "Sacha": "Sasha",
+  "Davies": "Davis",
+  "Ironman": "Iron man"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Could Sacha Coenen crash out of the last round and still win the title? I simulated it.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "He went in twenty-three points clear. Moto one, lap seventeen, he crashes. Zero points.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "It gets worse. Last in the field means the last gate, so he starts moto two from twenty-eighth.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "Cole Davies won moto one, and now he's two points clear.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Coenen wins moto two by fourteen seconds.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "Davies finishes second, and still loses the title by one point.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "Twenty-three points gone in a single moto. One left.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}
