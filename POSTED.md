@@ -29,3 +29,4 @@
 - 2026-12-21 10:21 Brussels reel gate pick https://www.instagram.com/reel/DhNJOWshuMm/ posts/2026-12-21-gate-pick (Kai OK'd the five; rest scheduled 11:15 contract-clauses, 12:10 deegan-one-point, 13:05 data-packs, 14:00 jett-last-night)
 - 2026-12-21 11:15 Brussels reel contract clauses https://www.instagram.com/reel/DhNPc-UoPZ4/ posts/2026-12-21-contract-clauses
 - 2026-12-21 12:10 Brussels reel Deegan one point https://www.instagram.com/reel/DhNVweTBUj0/ posts/2026-12-21-deegan-one-point
+- 2026-12-21 13:05 Brussels reel data packs + editor https://www.instagram.com/reel/DhNcDGNhZ6k/ posts/2026-12-21-data-packs
