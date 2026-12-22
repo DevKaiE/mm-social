@@ -36,3 +36,4 @@
 - 2026-12-22 extra reels (Kai OK 09:35 UTC, Kokoro fallback; spread over the day): jett-double (Jett wins both 450 titles, AMA seed 19), sx-rules (2027 SX rules vs 2026, Racer X 2026-11-03), sand (soil/deep sand), dilemma (rider blames the bike), staff (mechanic pre-contract). posts/2026-12-22-<name>
 - 2026-12-22 12:15 Brussels reel sx-rules https://www.instagram.com/reel/DhP7H1NK_C5/ posts/2026-12-22-sx-rules
 - 2026-12-22 14:00 Brussels reel sand https://www.instagram.com/reel/DhQHIRGqM5D/ posts/2026-12-22-sand
+- 2026-12-22 17:30 Brussels reel dilemma https://www.instagram.com/reel/DhQfJuRMXnC/ posts/2026-12-22-dilemma
