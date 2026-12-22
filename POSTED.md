@@ -32,3 +32,4 @@
 - 2026-12-21 13:05 Brussels reel data packs + editor https://www.instagram.com/reel/DhNcDGNhZ6k/ posts/2026-12-21-data-packs
 - 2026-12-21 14:00 Brussels reel Jett vs Webb 450 SX title by 6 (AMA seed 9) https://www.instagram.com/reel/DhNiT8BB85P/ posts/2026-12-21-jett-last-night
 - 2026-12-21 16:05 Brussels reel Coenen loses 23-pt lead, crashes moto 1, wins moto 2 from P28, 250 MX title by 1 (AMA seed 13, Kokoro fallback) https://www.instagram.com/reel/DhNwp6GzkjF/ posts/2026-12-21-ironman-finale
+- 2026-12-22 07:52 slot (motocross fans, story; published 07:15 UTC after Kai OK) reel three-way 450 SX title fight: Jett, Hunter Lawrence, Deegan within 10 pts after 12 rounds, Jett zero for two rounds, Deegan by 34, 8 lead changes (world 2027 pack, AMA seed 15; Kokoro fallback) posts/2026-12-22-three-way-title https://www.instagram.com/reel/DhPfPSBJXXO/
