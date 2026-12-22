@@ -1,0 +1,17 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {"stability": 0.4, "style": 0.35},
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {"DiFrancesco": "Dee Francesco", "Coenen": "Coo-nen", "Sacha": "Sasha", "Pierce": "Pierce", "Glendale": "Glendale"},
+ "lines": [
+  {"key": "hook", "text": "Your supercross rider only races half the season. Here's why.", "gap": 0},
+  {"key": "lean", "text": "The 250 class has two coasts. West runs ten rounds, East runs ten.", "gap": 0},
+  {"key": "snap", "text": "Only three nights, they share. Glendale, Pittsburgh, and the finale.", "gap": 0},
+  {"key": "b1", "text": "In one season, Ryder DiFrancesco led West by two points going into that finale.", "gap": 0},
+  {"key": "b2", "text": "Sacha Coenen won it. Title by three. East champion Pierce Brown was second.", "gap": 0},
+  {"key": "close", "text": "You pick your rider's coast before he races. After that, he's locked in.", "gap": 0},
+  {"key": "end", "text": "Free demo in bio. It plays best on PC.", "gap": 0}
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "seed": 6,
+ "riders": {
+  "r9": {
+   "name": "Sacha Coenen",
+   "age": 21,
+   "nat": "BEL",
+   "team": "KTM Racing",
+   "colors": {
+    "primary": "#ff6600",
+    "secondary": "#1e2a5a"
+   },
+   "isPlayer": false
+  },
+  "r11": {
+   "name": "Ryder DiFrancesco",
+   "age": 22,
+   "nat": "USA",
+   "team": "KTM Racing",
+   "colors": {
+    "primary": "#ff6600",
+    "secondary": "#1e2a5a"
+   },
+   "isPlayer": false
+  },
+  "r16": {
+   "name": "Pierce Brown",
+   "age": 25,
+   "nat": "USA",
+   "team": "Yamaha Star Racing",
+   "colors": {
+    "primary": "#1239a0",
+    "secondary": "#000000"
+   },
+   "isPlayer": false
+  }
+ }
+}
