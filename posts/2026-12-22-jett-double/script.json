@@ -1,0 +1,55 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "Haiden": "Hayden",
+  "Deegan": "Deegan",
+  "Shimoda": "Shimoda",
+  "Beaumer": "Boamer",
+  "Kitchen": "Kitchen",
+  "Webb": "Webb"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "I simulated twenty seasons. In one, Jett Lawrence won both four-fifty titles.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Supercross and motocross. Same season, same rider.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "At Fox Raceway he started fifteenth, and still won.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "He took supercross by forty-six points.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Then motocross by ninety, with Haiden Deegan second.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "Two championships, one season, one rider.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

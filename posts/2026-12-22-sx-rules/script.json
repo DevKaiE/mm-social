@@ -1,0 +1,55 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "Haiden": "Hayden",
+  "Deegan": "Deegan",
+  "Shimoda": "Shimoda",
+  "Beaumer": "Boamer",
+  "Kitchen": "Kitchen",
+  "Webb": "Webb"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Supercross cut two riders from the main event in 2027. The game does too.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Twenty riders in the main event, not twenty-two.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "The top eight from each heat go through, not nine.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "Triple Crown nights drop the heats and run three mains.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Points go down to twentieth place, to match.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "One switch when you start a game, twenty riders or the old twenty-two.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

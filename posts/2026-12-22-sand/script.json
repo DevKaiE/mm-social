@@ -1,0 +1,55 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "Haiden": "Hayden",
+  "Deegan": "Deegan",
+  "Shimoda": "Shimoda",
+  "Beaumer": "Boamer",
+  "Kitchen": "Kitchen",
+  "Webb": "Webb"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Deep sand does not hurt every rider the same. The game knows who it breaks.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "A rider with a sand skill keeps part of that edge on a sand track. A rider without it loses part of the gap.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "And in deep sand, moto two wears everyone out twice as fast.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "So the second race is decided by fitness.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Wet tracks work the same way, only less.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "Same rider, different soil, different result.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

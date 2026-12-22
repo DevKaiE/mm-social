@@ -1,0 +1,55 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "Haiden": "Hayden",
+  "Deegan": "Deegan",
+  "Shimoda": "Shimoda",
+  "Beaumer": "Boamer",
+  "Kitchen": "Kitchen",
+  "Webb": "Webb"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Another team wants your mechanic. You get one chance to keep him, and it costs.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "It happens in the last year of his deal, in the silly season.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "You see the offer, and the game shows the lowest salary that matches it.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "Every rider needs a mechanic, and every three riders a trainer.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Teams only go after staff clearly better than their weakest.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "Miss the match, and he leaves when the season ends.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

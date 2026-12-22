@@ -1,0 +1,55 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "Haiden": "Hayden",
+  "Deegan": "Deegan",
+  "Shimoda": "Shimoda",
+  "Beaumer": "Boamer",
+  "Kitchen": "Kitchen",
+  "Webb": "Webb"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Your rider wants to blame the bike. Let him, and it could cost you.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "He's unhappy with it, and he wants to say so in the press tent.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "Let him speak, and it can read as honest, and the team backs him. Or it backfires, and the owner loses confidence in you.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "Keep it in the garage, and he stays quiet. His morale drops a little.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "These moments come up when a rider's morale and confidence run low.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "Eighty-two of them, and every answer has a price.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}
