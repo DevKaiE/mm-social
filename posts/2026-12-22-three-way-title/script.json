@@ -1,0 +1,57 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "Haiden": "Hayden",
+  "Deegan": "Deegan",
+  "Lawrence": "Lawrence"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Could three riders fight for one supercross title all year? In my sim, they did.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Jett Lawrence, Hunter Lawrence and Haiden Deegan. After twelve rounds, ten points covered all three.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "Jett led with three rounds left. Then he scored nothing in the next two.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "Deegan took the lead and never gave it back.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "The lead changed hands eight times that season.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "Haiden Deegan won the title by thirty-four points.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "Three riders, one title, and one bad night decided it.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}
