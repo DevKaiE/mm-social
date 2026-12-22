@@ -36,3 +36,4 @@
 - 2026-12-22 extra reels (Kai OK 09:35 UTC, Kokoro fallback; spread over the day): jett-double (Jett wins both 450 titles, AMA seed 19), sx-rules (2027 SX rules vs 2026, Racer X 2026-11-03), sand (soil/deep sand), dilemma (rider blames the bike), staff (mechanic pre-contract). posts/2026-12-22-<name>
 - 2026-12-22 12:15 Brussels reel sx-rules https://www.instagram.com/reel/DhP7H1NK_C5/ posts/2026-12-22-sx-rules
 - 2026-12-22 14:00 Brussels reel sand https://www.instagram.com/reel/DhQHIRGqM5D/ posts/2026-12-22-sand
+- 2026-12-22 15:52 slot (management fans, mechanic + story; published 16:25 UTC after Kai OK) reel 250SX East/West Showdown: 10 rounds each, 3 shared nights; DiFrancesco led West by 2, Coenen won the finale, title by 3, Pierce Brown East champion (world 2027 pack, AMA seed 6; Kokoro fallback) https://www.instagram.com/reel/DhQegCiJakr/ posts/2026-12-22-coasts
