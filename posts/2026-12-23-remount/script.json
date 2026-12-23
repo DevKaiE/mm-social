@@ -1,0 +1,17 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {"stability": 0.4, "style": 0.35},
+ "style": "Read like a calm motocross commentator who is a little amazed",
+ "say": {"Coenen": "Koonen", "Sacha": "Sasha", "Cole": "Cole"},
+ "lines": [
+  {"key": "hook", "text": "A crash costs thirty seconds in the game. Sacha Coenen still finished fifth.", "gap": 0},
+  {"key": "lean", "text": "Thunder Valley, moto two. He started first, hit the ground, and picked the bike up.", "gap": 0},
+  {"key": "snap", "text": "Fifth, sixteen seconds off the win. Without the crash, he wins by fourteen.", "gap": 0},
+  {"key": "b1", "text": "A crash can end three ways. He's hurt, he's out, or he's back on the bike.", "gap": 0},
+  {"key": "b2", "text": "It still cost him. Cole Davies took the points lead by eight.", "gap": 0},
+  {"key": "close", "text": "One crash. Thirty seconds. Eight points.", "gap": 0},
+  {"key": "end", "text": "Free demo in bio. It plays best on PC.", "gap": 0}
+ ]
+}
