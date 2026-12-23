@@ -6,7 +6,7 @@
  "style": "Read this like a calm, dry motocross commentator, building a little tension",
  "say": {"Davies": "Davies", "250": "two-fifty", "450": "four-fifty"},
  "lines": [
-  {"key": "hook", "text": "Cole Davies won both 250 titles, and the rules still push him out.", "gap": 0},
+  {"key": "hook", "text": "Cole Davies won both 250 titles. Now he has to leave the class.", "gap": 0},
   {"key": "lean", "text": "Supercross West by seventy-six points. Outdoors by seventy-eight. Both his second.", "gap": 0},
   {"key": "snap", "text": "Three seasons, two titles in each. That's the limit.", "gap": 0},
   {"key": "b1", "text": "Next year he rides the 450 class, and his old 250 seat is empty.", "gap": 0},
