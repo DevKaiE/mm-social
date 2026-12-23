@@ -1,0 +1,17 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {"stability": 0.4, "style": 0.35},
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {"Davies": "Davies", "250": "two-fifty", "450": "four-fifty"},
+ "lines": [
+  {"key": "hook", "text": "Cole Davies won both 250 titles, and the rules still push him out.", "gap": 0},
+  {"key": "lean", "text": "Supercross West by seventy-six points. Outdoors by seventy-eight. Both his second.", "gap": 0},
+  {"key": "snap", "text": "Three seasons, two titles in each. That's the limit.", "gap": 0},
+  {"key": "b1", "text": "Next year he rides the 450 class, and his old 250 seat is empty.", "gap": 0},
+  {"key": "b2", "text": "In the game you plan for that a year early. Who rides your 250 bike next?", "gap": 0},
+  {"key": "close", "text": "Or keep him one more outdoor season, if he isn't ready.", "gap": 0},
+  {"key": "end", "text": "Free demo in bio. It plays best on PC.", "gap": 0}
+ ]
+}
