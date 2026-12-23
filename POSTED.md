@@ -43,3 +43,4 @@
 - 2026-12-23 reel owner can fire you, goal levels (Kokoro fallback) https://www.instagram.com/reel/DhScS-iSJ6s/ posts/2026-12-23-owner. Scheduled: pressure 14:00, scouting 18:30 Brussels (posts/2026-12-23-pressure, -scouting)
 - 2026-12-23 14:00 reel pressure motos, mental stat (Kokoro fallback) https://www.instagram.com/reel/DhSr5rfSiDo/ posts/2026-12-23-pressure
 - 2026-12-23 15:52 slot (motocross fans, story; published after Kai OK) reel Sacha Coenen crashes in moto 2 at Thunder Valley, remounts (30 s), still 5th, 16 s off the win; Davies takes points lead by 8 (world 2027 pack, AMA seed 1; Kokoro fallback) https://www.instagram.com/reel/DhS7qNup7vo/ posts/2026-12-23-remount
+- 2026-12-23 18:30 reel scouting ranges (Kokoro fallback) https://www.instagram.com/reel/DhTK1DENUY0/ posts/2026-12-23-scouting
