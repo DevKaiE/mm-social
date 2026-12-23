@@ -1,0 +1,48 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read like a dry, slightly warning commentator",
+ "say": {},
+ "lines": [
+  {
+   "key": "hook",
+   "text": "You can be fired. The owner starts you at 70 out of 100.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Before round one, you set a goal for every rider. Cautious, realistic, or ambitious.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "The safe goal pays the least, and costs the most when you miss it.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "Aim high, and a miss costs nine. Hit it, and you gain twenty-four.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Fall to zero and the owner ends your game.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "So how bold are you?",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

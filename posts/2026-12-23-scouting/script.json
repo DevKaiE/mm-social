@@ -1,0 +1,48 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read like a calm, slightly wry talent scout",
+ "say": {},
+ "lines": [
+  {
+   "key": "hook",
+   "text": "You never see a rider's real numbers. Only a guess.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Every rider you haven't signed shows as a range. Potential, give or take fifteen.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "Pay a scout, and it tightens to ten.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "Sign the rider and it narrows every round. A full season in, the attributes are exact.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Until then, you're betting on a range, not a rider.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "Every big signing starts as a guess.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read like a tense motocross commentator before the finale",
+ "say": {},
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Pressure makes a rider crash up to 30% more. Unless their head is right.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "In the last three rounds, the top five in the standings feel it. So does anyone starting in the top three.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "Pressure doesn't make a rider slower. It makes the moto less predictable, and crashes likelier.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "A rider with mental one hundred cuts that by thirty percent.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "At fifty, nothing changes. At zero, it gets thirty percent worse.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "Same speed. Different head. Different title.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}
