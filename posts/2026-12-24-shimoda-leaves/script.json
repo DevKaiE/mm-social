@@ -1,0 +1,17 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {"stability": 0.4, "style": 0.35},
+ "style": "Read like a calm motocross commentator telling a story with a turn in it",
+ "say": {"Shimoda": "Shi-mo-da"},
+ "lines": [
+  {"key": "hook", "text": "He won the 250 East title by one point. Honda still lost him.", "gap": 0},
+  {"key": "lean", "text": "His Honda deal was running out, and Yamaha got to him first.", "gap": 0},
+  {"key": "snap", "text": "A pre-contract signs a rider before his deal ends. The champion was gone.", "gap": 0},
+  {"key": "b1", "text": "So Honda signed Levi Kitchen from Kawasaki. Second in the West, second outdoors.", "gap": 0},
+  {"key": "b2", "text": "Kawasaki lost a runner-up. Honda swapped a champion for a runner-up. Yamaha got the title.", "gap": 0},
+  {"key": "close", "text": "One point won the title. It didn't win the contract.", "gap": 0},
+  {"key": "end", "text": "Free demo in bio. It plays best on PC.", "gap": 0}
+ ]
+}
