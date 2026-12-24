@@ -1,0 +1,17 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {"stability": 0.4, "style": 0.35},
+ "style": "Read like a calm motocross commentator explaining a detail most fans miss",
+ "say": {},
+ "lines": [
+  {"key": "hook", "text": "The qualifying race can't win you the weekend. It still decides it.", "gap": 0},
+  {"key": "lean", "text": "In the world series it scores points too. Ten for the winner, down to one for tenth.", "gap": 0},
+  {"key": "snap", "text": "It doesn't count for the overall. Win it, and Sunday still starts from zero.", "gap": 0},
+  {"key": "b1", "text": "What it buys is the gate. Both motos on Sunday start from the qualifying race result.", "gap": 0},
+  {"key": "b2", "text": "And the risk stays. The bike can still break, in a race a third shorter.", "gap": 0},
+  {"key": "close", "text": "Ten points, a gate, and nothing to win on the day.", "gap": 0},
+  {"key": "end", "text": "Free demo in bio. It plays best on PC.", "gap": 0}
+ ]
+}
