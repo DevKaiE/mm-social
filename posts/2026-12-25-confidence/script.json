@@ -1,0 +1,53 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read like a calm motocross commentator who is a little amazed",
+ "say": {
+  "Mumford": "Mumford",
+  "Jett": "Jet",
+  "450": "four-fifty",
+  "250": "two-fifty"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Confidence is real in the game. You only ever see an arrow.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Jett Lawrence won fifteen of twenty-two outdoor motos, and his confidence climbed with every win.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "Carson Mumford had the other season. Every round, a little lower.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "The game gives the first rider extra pace. The second one crashes nearly forty percent more.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "And one crash in the final round took eight points off Jett's confidence anyway.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "Streaks are real. So are spirals.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}
