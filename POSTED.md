@@ -46,3 +46,4 @@
 - 2026-12-23 18:30 reel scouting ranges (Kokoro fallback) https://www.instagram.com/reel/DhTK1DENUY0/ posts/2026-12-23-scouting
 - 2026-12-24 07:52 slot (motocross fans, mechanic; published after Kai OK) reel qualifying race: 10-1 points, not overall, sets both Sunday gates (Kokoro fallback) https://www.instagram.com/reel/DhUxzVThEAK/ posts/2026-12-24-qualifying-race
 - 2026-12-24 15:52 slot (management fans, story; published after Kai OK) reel Jo Shimoda wins 250 East by 1 point, Yamaha pre-contracts him from Honda HRC, Honda signs Levi Kitchen (world 2027 pack, AMA seed 5; Kokoro fallback) https://www.instagram.com/reel/DhVjQiYNczP/ posts/2026-12-24-shimoda-leaves
+- 2026-12-25 07:52 slot (management fans, mechanic; published after Kai OK) reel seat ranks: demoted rider -25 morale unless partner clearly better, rank adds +6/+3 to offers (caption says swap comes in next update; Kokoro fallback) https://www.instagram.com/reel/DhXaBrXMY3z/ posts/2026-12-25-seat-ranks
