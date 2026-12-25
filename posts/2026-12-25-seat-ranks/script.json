@@ -1,0 +1,9 @@
+{"engine":"elevenlabs","voice":"JBFqnCBsd6RMkjVDRZzb","continuous":true,"voice_settings":{"stability":0.4,"style":0.35},"style":"Read like a calm, slightly warning commentator","say":{},
+"lines":[
+{"key":"hook","text":"Swap your two riders' seats and one of them loses twenty-five morale. Unless he's clearly beaten.","gap":0},
+{"key":"lean","text":"A seat rank is a promise. First seat, second seat, and the rider holding it counts on it.","gap":0},
+{"key":"snap","text":"So the one you demote takes the hit, whoever replaces him.","gap":0},
+{"key":"b1","text":"Unless the rider taking his place out-rates him by about five points. Showmen want a wider gap.","gap":0},
+{"key":"b2","text":"The rank also sells the seat. A first seat adds six to an offer, a second adds three.","gap":0},
+{"key":"close","text":"So who gets the number one plate?","gap":0},
+{"key":"end","text":"Free demo in bio. It plays best on PC.","gap":0}]}
