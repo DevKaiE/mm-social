@@ -1,0 +1,7 @@
+{"riders":[],"scenes":[
+{"head":"Swap two seats","sub":"Seat ranks, off-season","hot":true,"steps":[{"l":"1st seat","on":true},{"l":"2nd seat","on":true}],"k":"hook","until":"lean"},
+{"head":"A rank is a promise","sub":"The rider counts on it","steps":[{"l":"1st seat"},{"l":"2nd seat"},{"l":"3rd seat"}],"k":"lean","until":"snap"},
+{"head":"Demoted rider's morale","sub":"Once, when you save the swap","hot":true,"bars":[{"l":"Demoted","v":0.25,"t":"-25","hot":true}],"k":"snap","until":"b1"},
+{"head":"Clearly better replacement","sub":"Rating lead, average flair","hot":true,"heads":["Lead 5+","Lead less"],"cmp":[{"l":"Morale hit","a":"0","b":"-25"}],"k":"b1","until":"b2"},
+{"head":"Ranks sell seats","sub":"Added to an offer's appeal","bars":[{"l":"1st seat","v":0.6,"t":"+6","hot":true},{"l":"2nd seat","v":0.3,"t":"+3"},{"l":"3rd seat","v":0,"t":"0"}],"k":"b2","until":"close"},
+{"head":"Who gets number one?","sub":"Your call","steps":[{"l":"The proven one"},{"l":"The rising one","on":true}],"k":"close","until":"end"}]}
