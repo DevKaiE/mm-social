@@ -1,0 +1,52 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read like a calm motocross commentator telling a story with a turn in it",
+ "say": {
+  "Coenen": "Koo-nen",
+  "450": "four-fifty",
+  "250": "two-fifty"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Yamaha bought a 250 champion from KTM. It already had the other one.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Sacha Coenen took the indoor title for KTM by twenty-one points. Cole Davies won outdoors by ninety-one.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "But Davies was moving up to the 450, so Yamaha needed a rider.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "It pre-contracted Coenen before the season even ended.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "KTM lost the champion it built. Yamaha now owns both 250 titles.",
+   "gap": 0
+  },
+  {
+   "key": "close",
+   "text": "Win a title, and every team wants you for the next one.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

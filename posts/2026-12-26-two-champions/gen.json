@@ -1,0 +1,8 @@
+{"riders":[],"scenes":[
+{"k":"hook","until":"lean","head":"Two 250 champions","sub":"One team","hot":true,"cmp":{"heads":["Indoor","Outdoor"],"rows":[{"l":"Sacha Coenen","a":"1st","b":"2nd"},{"l":"Cole Davies","a":"2nd","b":"1st"}]}},
+{"k":"lean","until":"snap","head":"Titles won by","sub":"Coenen KTM · Davies Yamaha","hot":true,"cmp":{"heads":["Indoor","Outdoor"],"rows":[{"l":"Margin, points","a":"21","b":"91"}]}},
+{"k":"snap","until":"b1","head":"Davies moves up","sub":"Yamaha seat opens","steps":[{"l":"Davies wins outdoors","on":true},{"l":"Moves up to the 450","on":true},{"l":"250 seat empty"}]},
+{"k":"b1","until":"b2","head":"Yamaha pre-contracts Coenen","sub":"Before the season ends","hot":true,"cmp":{"heads":["Before","After"],"rows":[{"l":"Sacha Coenen","a":"KTM","b":"Yamaha"}]}},
+{"k":"b2","until":"close","head":"KTM loses its champion","sub":"Yamaha owns both titles","steps":[{"l":"KTM loses Coenen"},{"l":"Yamaha keeps Davies","on":true},{"l":"Yamaha signs Coenen","on":true}]},
+{"k":"close","until":"end","head":"A title gets you noticed","sub":"Contracts decide the rest","hot":true,"big":{"n":2,"label":"250 champions, one team"}}
+]}
