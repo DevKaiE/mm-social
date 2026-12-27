@@ -1,0 +1,8 @@
+{"riders":[],"scenes":[
+{"k":"hook","until":"lean","head":"Van or semi?","sub":"Team transport, 3 levels","steps":[{"l":"Van","on":true},{"l":"Truck"},{"l":"Semi"},{"l":"Semi + hospitality"}]},
+{"k":"lean","until":"snap","head":"Travel cost","sub":"Every round you attend","hot":true,"cmp":[{"l":"Travel cost","a":"×1.0","b":"×1.7"}],"heads":["Van","Top rig"]},
+{"k":"snap","until":"b1","head":"Why buy it?","sub":"Three returns","hot":true,"steps":[{"l":"Fresher riders","on":true},{"l":"Happier sponsors","on":true},{"l":"Better offers to riders","on":true}]},
+{"k":"b1","until":"b2","head":"Fresher riders","sub":"Extra fatigue recovery, every rider","cmp":[{"l":"Travel cost","a":"×1.0","b":"×1.7"},{"l":"Recovery","a":"0","b":"+6"}],"heads":["Van","Top rig"]},
+{"k":"b2","until":"b3","head":"Happier sponsors","sub":"Hospitality in sponsor offers","cmp":[{"l":"Travel cost","a":"×1.0","b":"×1.7"},{"l":"Recovery","a":"0","b":"+6"},{"l":"Sponsor offers","a":"×1.0","b":"×1.2"}],"heads":["Van","Top rig"]},
+{"k":"b3","until":"close","head":"Riders notice","sub":"Counts in every rider offer","cmp":[{"l":"Travel cost","a":"×1.0","b":"×1.7"},{"l":"Recovery","a":"0","b":"+6"},{"l":"Sponsor offers","a":"×1.0","b":"×1.2"},{"l":"Rider appeal","a":"0","b":"+6"}],"heads":["Van","Top rig"]},
+{"k":"close","until":"end","head":"Worth the bill?","sub":"Your call","steps":[{"l":"The big rig","on":true},{"l":"The van"}]}]}

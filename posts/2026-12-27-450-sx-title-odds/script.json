@@ -1,0 +1,10 @@
+{"engine":"elevenlabs","voice":"JBFqnCBsd6RMkjVDRZzb","continuous":true,"voice_settings":{"stability":0.4,"style":0.35},"style":"Read this like a calm, dry motocross commentator, building a little tension",
+"say":{"Roczen":"Rock-zen","Deegan":"Dee-gun"},
+"lines":[
+{"key":"hook","text":"Who wins the 450 Supercross title? I played the season sixty times.","gap":0},
+{"key":"lean","text":"Jett Lawrence takes thirty-eight. Hunter, seventeen.","gap":0},
+{"key":"snap","text":"So a Lawrence wins it fifty-five times out of sixty.","gap":0},
+{"key":"b1","text":"Haiden Deegan gets three. Roczen, two.","gap":0},
+{"key":"b2","text":"And it's rarely close. Only seven seasons end within ten points.","gap":0},
+{"key":"pay","text":"My pick: Jett. About sixty-three percent.","gap":0},
+{"key":"end","text":"Who's yours? Free demo's in bio. It plays best on PC.","gap":0}]}
