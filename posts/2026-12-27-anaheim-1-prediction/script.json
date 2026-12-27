@@ -1,10 +1,10 @@
 {"engine":"elevenlabs","voice":"JBFqnCBsd6RMkjVDRZzb","continuous":true,"voice_settings":{"stability":0.4,"style":0.35,"use_speaker_boost":true},"style":"Read this like a calm, dry motocross commentator, building a little tension",
-"say":{"Anaheim":"Anna-hime","Roczen":"Rock-zen","Deegan":"Dee-gun","Coenen":"Koo-nen","Sacha":"Sasha"},
+"say":{"Anaheim":"Anna-hime","Roczen":"Rock-zen","Deegan":"Dee-gun","Coenen":"Koo-nen","Sacha":"Sasha","Prado":"Prah-doh"},
 "lines":[
 {"key":"hook","text":"I ran Anaheim 1 a hundred times. Here's who wins.","gap":0},
 {"key":"lean","text":"In the 450, Jett Lawrence wins thirty-five. Hunter, twenty-nine.","gap":0},
-{"key":"snap","text":"So the favourite loses almost two nights in three.","gap":0},
-{"key":"b1","text":"Deegan takes seventeen. Roczen, six.","gap":0},
-{"key":"b2","text":"The 250 is tighter. Cole Davies, thirty-nine. Sacha Coenen, twenty-five.","gap":0},
+{"key":"snap","text":"So even the favourite loses almost two nights in three.","gap":0},
+{"key":"b1","text":"Deegan takes seventeen. Roczen six, Webb five.","gap":0},
+{"key":"b2","text":"The 250 is tighter. Cole Davies, thirty-nine. Sacha Coenen, twenty-five. Kitchen, twenty.","gap":0},
 {"key":"pay","text":"My call: Jett and Davies. Right about a third of the time.","gap":0},
 {"key":"end","text":"Who are you picking? Free demo's in bio. It plays best on PC.","gap":0}]}
