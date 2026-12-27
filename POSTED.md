@@ -54,3 +54,4 @@
 - 2026-12-27 07:52 slot (management fans, mechanic; published after Kai OK) reel silly season opens 1 July, rumours labelled Solid source / Likely / Hearsay (Kokoro fallback) https://www.instagram.com/reel/DhcXQJzTQbC/ posts/2026-12-27-july-rumours
 - 2026-12-27 11:30 extra reel 450 SX title odds, 60 seasons (Kokoro fallback) https://www.instagram.com/reel/Dhct72UO3rR/ posts/2026-12-27-450-sx-title-odds
 - 2026-12-27 15:52 slot (motocross fans, story; published 18:08 Brussels after Kai OK) reel underdog RJ Hampshire wins 450 MX title by 17 over Hunter, 35 over Jett, from 31 down with 4 rounds left (world 2027 pack, AMA seed 301, 1 of 140 seasons; Kokoro fallback) https://www.instagram.com/reel/DhdbbHlBt_1/ posts/2026-12-27-rj-underdog
+- 2026-12-27 19:00 extra reel transport rig: van vs semi + hospitality (Kokoro fallback) https://www.instagram.com/reel/DhdhdAnB17l/ posts/2026-12-27-transport-rig
