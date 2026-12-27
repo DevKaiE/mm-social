@@ -52,3 +52,4 @@
 - 2026-12-26 15:52 slot (management fans, mechanic; published after Kai OK) reel factory deal target: miss = -5 reputation + no renewal, slack 1/2, beat by 3 = renewal a level up (Kokoro fallback) https://www.instagram.com/reel/Dhat9-6OB_w/ posts/2026-12-26-factory-target
 - 2026-12-27 extra reel Anaheim 1 prediction, 100 sims (Kokoro fallback) https://www.instagram.com/reel/DhcXMruyHVF/ posts/2026-12-27-anaheim-1-prediction. Scheduled: 450 title odds 11:30, transport rig 19:00 Brussels (posts/2026-12-27-450-sx-title-odds, -transport-rig)
 - 2026-12-27 07:52 slot (management fans, mechanic; published after Kai OK) reel silly season opens 1 July, rumours labelled Solid source / Likely / Hearsay (Kokoro fallback) https://www.instagram.com/reel/DhcXQJzTQbC/ posts/2026-12-27-july-rumours
+- 2026-12-27 11:30 extra reel 450 SX title odds, 60 seasons (Kokoro fallback) https://www.instagram.com/reel/Dhct72UO3rR/ posts/2026-12-27-450-sx-title-odds
