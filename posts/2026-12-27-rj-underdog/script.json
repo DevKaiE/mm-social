@@ -1,0 +1,63 @@
+{
+ "engine": "elevenlabs",
+ "speed": 1.2,
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "Deegan": "Dee-gun",
+  "RJ": "R.J.",
+  "Washougal": "Wah-shoo-gull",
+  "Hampshire": "Hamp-sheer",
+  "450": "four-fifty",
+  "140": "a hundred and forty",
+  "31": "thirty-one",
+  "22": "twenty-two"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "RJ Hampshire beat both Lawrences to the 450 title once. I ran 140 seasons.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "He'd been hurt twice in Supercross and finished it fifteenth.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "Outdoors, four rounds left, he's 31 points behind Hunter.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "Then a wet Washougal. Hunter and Deegan crash out of moto one, RJ takes second.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "31 down is now nine up.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "He only won two motos. Hunter won six. But RJ scored in all 22.",
+   "gap": 0
+  },
+  {
+   "key": "pay",
+   "text": "Champion, by seventeen.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

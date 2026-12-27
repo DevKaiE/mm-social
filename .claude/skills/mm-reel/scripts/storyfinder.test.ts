@@ -6,8 +6,7 @@ import { it } from 'vitest'
 import { writeFileSync, readFileSync } from 'node:fs'
 import { gameData, builtInPacksOf, parsePack, combinePacks, type GameData } from '@/data'
 import { testGame, playSeason, endOfSeason } from '@/test/helpers'
-import { playerSeason, findRuleset } from '@/game/core'
-import { riderStandings } from '@/game/racing'
+import { playerSeason, findRuleset, riderStandings } from '@/game/core'
 
 function load(): { data: GameData; packs?: never[] } {
   if (!process.env.PACK) return { data: gameData }
