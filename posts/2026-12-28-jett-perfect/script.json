@@ -1,0 +1,56 @@
+{
+ "engine": "elevenlabs",
+ "speed": 1.25,
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "Deegan": "Dee-gun",
+  "2023": "twenty twenty-three",
+  "58": "fifty-eight",
+  "87": "eighty-seven",
+  "22": "twenty-two",
+  "100": "a hundred"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Jett Lawrence won all 22 outdoor motos in 2023. I gave him 100 tries to repeat it.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "In the game, he never does. 58 times, it's already over after one moto.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "Even in his best summer, he loses two of the first three.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Then he wins fifteen in a row,",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "until Haiden Deegan beats him at Budds Creek.",
+   "gap": 0
+  },
+  {
+   "key": "pay",
+   "text": "Nineteen wins, champion by 87, and still not perfect.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}
