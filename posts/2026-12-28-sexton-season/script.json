@@ -1,0 +1,66 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "speed": 1.25,
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "100": "a hundred",
+  "2027": "twenty twenty-seven",
+  "49": "forty-nine",
+  "82": "eighty-two",
+  "Roczen": "Rock-zen",
+  "Deegan": "Dee-gun"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Can Chase Sexton beat the Lawrences in 2027? I ran it 100 times.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Most seasons he's fifth to tenth in Supercross.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "But once, he leads it with one race to go.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "He's 49 behind when Hunter gets hurt at Daytona,",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "then he wins Denver to go seven clear.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "In Salt Lake, Hunter's second, Chase only seventh,",
+   "gap": 0
+  },
+  {
+   "key": "b4",
+   "text": "and the title's gone by one point.",
+   "gap": 0
+  },
+  {
+   "key": "pay",
+   "text": "So, no titles in 100. My call? Jett first, Chase seventh.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Where do you have him? Free demo's in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

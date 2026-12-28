@@ -1,0 +1,67 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "speed": 1.25,
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "100": "a hundred",
+  "96": "ninety-six",
+  "2029": "twenty twenty-nine",
+  "2031": "twenty thirty-one",
+  "Ducati": "Doo-cahtee",
+  "41": "forty-one",
+  "59": "fifty-nine"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Should Chase Sexton leave Honda? I played his career 100 times.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "In 96 of them, he never wins another title.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "The other four? He'd always left Quad Lock Honda first.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "In the best one, Ducati signs him for 2029.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "He wins the outdoor title that summer,",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "then loses the 2031 one to Jett by five points,",
+   "gap": 0
+  },
+  {
+   "key": "b4",
+   "text": "and at thirty-two, he finally wins Supercross again.",
+   "gap": 0
+  },
+  {
+   "key": "pay",
+   "text": "Stay, and it's none in 41. Go, and it's four in 59. What would you do?",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

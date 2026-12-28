@@ -1,0 +1,156 @@
+{
+ "seasons": 100,
+ "hist": {
+  "1": 0,
+  "2": 2,
+  "3": 2,
+  "4": 5,
+  "5": 16,
+  "6": 16,
+  "7": 16,
+  "8": 9,
+  "9": 16,
+  "10": 9,
+  "11": 2,
+  "12": 0,
+  "13": 3,
+  "14": 2,
+  "15": 2
+ },
+ "champs": [
+  [
+   "Jett Lawrence",
+   62
+  ],
+  [
+   "Hunter Lawrence",
+   29
+  ],
+  [
+   "Haiden Deegan",
+   4
+  ],
+  [
+   "Ken Roczen",
+   3
+  ],
+  [
+   "Cooper Webb",
+   2
+  ]
+ ],
+ "gap": [
+  -4,
+  -13,
+  -23,
+  -28,
+  -41,
+  -43,
+  -46,
+  -49,
+  -29,
+  -9,
+  9,
+  12,
+  8,
+  6,
+  4,
+  7,
+  -1
+ ],
+ "venues": [
+  "anaheim-1",
+  "san-diego",
+  "anaheim-2",
+  "san-antonio",
+  "tampa",
+  "glendale",
+  "detroit",
+  "arlington",
+  "daytona",
+  "indianapolis",
+  "seattle",
+  "foxborough",
+  "baltimore",
+  "east-rutherford",
+  "pittsburgh",
+  "denver",
+  "salt-lake-city"
+ ],
+ "denver": [
+  {
+   "name": "Chase Sexton",
+   "team": "Quad Lock Honda",
+   "colors": {
+    "primary": "#fe0000",
+    "secondary": "#2261ae"
+   },
+   "pts": 275
+  },
+  {
+   "name": "Hunter Lawrence",
+   "team": "Honda HRC",
+   "colors": {
+    "primary": "#e60012",
+    "secondary": "#ffffff"
+   },
+   "pts": 268
+  },
+  {
+   "name": "Haiden Deegan",
+   "team": "Yamaha Star Racing",
+   "colors": {
+    "primary": "#1239a0",
+    "secondary": "#000000"
+   },
+   "pts": 253
+  },
+  {
+   "name": "Ken Roczen",
+   "team": "PMG Suzuki",
+   "colors": {
+    "primary": "#f4d000",
+    "secondary": "#1100ff"
+   },
+   "pts": 236
+  }
+ ],
+ "final": [
+  {
+   "name": "Hunter Lawrence",
+   "team": "Honda HRC",
+   "colors": {
+    "primary": "#e60012",
+    "secondary": "#ffffff"
+   },
+   "pts": 290
+  },
+  {
+   "name": "Chase Sexton",
+   "team": "Quad Lock Honda",
+   "colors": {
+    "primary": "#fe0000",
+    "secondary": "#2261ae"
+   },
+   "pts": 289
+  },
+  {
+   "name": "Haiden Deegan",
+   "team": "Yamaha Star Racing",
+   "colors": {
+    "primary": "#1239a0",
+    "secondary": "#000000"
+   },
+   "pts": 264
+  },
+  {
+   "name": "Ken Roczen",
+   "team": "PMG Suzuki",
+   "colors": {
+    "primary": "#f4d000",
+    "secondary": "#1100ff"
+   },
+   "pts": 254
+  }
+ ]
+}
