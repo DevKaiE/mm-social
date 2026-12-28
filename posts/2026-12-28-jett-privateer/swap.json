@@ -1,0 +1,13 @@
+{
+  "seasons": 100,
+  "titles": { "honda": 62, "ktm": 2 },
+  "honda": { "colors": ["#e60012", "#ffffff"], "bike": [84, 83, 82, 84] },
+  "ktm": { "colors": ["#0999d7", "#ff4900"], "bike": [75, 71, 73, 73] },
+  "breakdowns": { "honda": 8, "ktm": 121 },
+  "final": [
+    { "name": "Jett Lawrence", "team": "Moranz’s KTM", "colors": { "primary": "#0999d7", "secondary": "#ff4900" }, "pts": 315 },
+    { "name": "Ken Roczen", "team": "PMG Suzuki", "colors": { "primary": "#f4d000", "secondary": "#1100ff" }, "pts": 309 },
+    { "name": "Haiden Deegan", "team": "Yamaha Star Racing", "colors": { "primary": "#1239a0", "secondary": "#000000" }, "pts": 306 }
+  ],
+  "moranz": { "mainsPerSeason": { "ktm": 1.93, "honda": 5.05 }, "bestRank": { "ktm": 23, "honda": 20 } }
+}

@@ -1,0 +1,12 @@
+{"engine":"elevenlabs","speed":1.25,"voice":"JBFqnCBsd6RMkjVDRZzb","continuous":true,"voice_settings":{"stability":0.4,"style":0.35},
+"style":"Read this like a calm, dry motocross commentator, building a little tension",
+"say":{"Roczen":"Rock-zen","Moranz":"Moranz","100":"a hundred","62":"sixty-two","121":"a hundred and twenty-one","KTM":"K T M"},
+"lines":[
+{"key":"hook","text":"I took Jett Lawrence's factory Honda away 100 times. Did he still win?","gap":0},
+{"key":"lean","text":"On the Honda, he takes the Supercross title 62 times.","gap":0},
+{"key":"snap","text":"On Kevin Moranz's privateer KTM? Twice.","gap":0},
+{"key":"b1","text":"It's slower, and it keeps breaking. Eight breakdowns turn into 121.","gap":0},
+{"key":"b2","text":"His closest title came down to six points over Ken Roczen.","gap":0},
+{"key":"b3","text":"And Moranz, on Jett's Honda? More main events, but never better than twentieth.","gap":0},
+{"key":"pay","text":"So a title takes both. Which would you pay for first?","gap":0},
+{"key":"end","text":"Free demo's in bio. It plays best on PC.","gap":0}]}
