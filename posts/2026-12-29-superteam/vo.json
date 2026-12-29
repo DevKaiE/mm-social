@@ -1,0 +1,62 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "bm_george",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "I put Haiden Deegan next to both Lawrences 100 times. Who leaves first?",
+   "start": 0.2,
+   "dur": 4.61
+  },
+  {
+   "key": "lean",
+   "text": "Year one, that Honda team wins Supercross 97 times.",
+   "start": 4.81,
+   "dur": 3.58
+  },
+  {
+   "key": "snap",
+   "text": "Within four years, it's broken up in 78.",
+   "start": 8.39,
+   "dur": 2.88
+  },
+  {
+   "key": "b1",
+   "text": "And usually, Deegan's the first to go.",
+   "start": 11.27,
+   "dur": 2.33
+  },
+  {
+   "key": "b2",
+   "text": "In this one he wins the 2028 title, as Honda's number three.",
+   "start": 13.6,
+   "dur": 4.05
+  },
+  {
+   "key": "b3",
+   "text": "Triumph makes him number one, for more than double the money,",
+   "start": 17.65,
+   "dur": 3.05
+  },
+  {
+   "key": "b4",
+   "text": "and he beats both Lawrences to the next title by 22 points.",
+   "start": 20.7,
+   "dur": 3.63
+  },
+  {
+   "key": "pay",
+   "text": "There's only one top seat. Who'd you give it to?",
+   "start": 24.33,
+   "dur": 2.5
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "start": 26.82,
+   "dur": 2.99
+  }
+ ],
+ "total": 31.41
+}

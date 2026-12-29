@@ -1,0 +1,72 @@
+{
+ "seasons": 100,
+ "yearOneTitles": 97,
+ "split": 78,
+ "first": [
+  [
+   "Deegan",
+   44
+  ],
+  [
+   "Hunter",
+   19
+  ],
+  [
+   "Jett",
+   12
+  ],
+  [
+   "Two at once",
+   3
+  ]
+ ],
+ "seed": 31,
+ "sx2028": [
+  [
+   "Haiden Deegan",
+   349,
+   3
+  ],
+  [
+   "Jett Lawrence",
+   340,
+   1
+  ],
+  [
+   "Hunter Lawrence",
+   298,
+   2
+  ]
+ ],
+ "sx2029": [
+  [
+   "Haiden Deegan",
+   "Triumph Racing",
+   363
+  ],
+  [
+   "Hunter Lawrence",
+   "Honda HRC",
+   341
+  ],
+  [
+   "Jett Lawrence",
+   "Honda HRC",
+   302
+  ]
+ ],
+ "salary": {
+  "honda": 1248000,
+  "triumph": 2831000
+ },
+ "colors": {
+  "honda": [
+   "#e60012",
+   "#ffffff"
+  ],
+  "triumph": [
+   "#111111",
+   "#ffffff"
+  ]
+ }
+}

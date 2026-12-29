@@ -1,0 +1,66 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "speed": 1.25,
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "100": "a hundred",
+  "97": "ninety-seven",
+  "78": "seventy-eight",
+  "22": "twenty-two",
+  "2028": "twenty twenty-eight",
+  "Deegan": "Dee-gun"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "I put Haiden Deegan next to both Lawrences 100 times. Who leaves first?",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Year one, that Honda team wins Supercross 97 times.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "Within four years, it's broken up in 78.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "And usually, Deegan's the first to go.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "In this one he wins the 2028 title, as Honda's number three.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "Triumph makes him number one, for more than double the money,",
+   "gap": 0
+  },
+  {
+   "key": "b4",
+   "text": "and he beats both Lawrences to the next title by 22 points.",
+   "gap": 0
+  },
+  {
+   "key": "pay",
+   "text": "There's only one top seat. Who'd you give it to?",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}
