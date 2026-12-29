@@ -1,0 +1,66 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "speed": 1.25,
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "style": "Read this like a calm, dry motocross commentator, building a little tension",
+ "say": {
+  "Roczen": "Rock-zen",
+  "100": "a hundred",
+  "48": "forty-eight",
+  "13": "thirteen",
+  "119": "a hundred and nineteen",
+  "86": "eighty-six"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "How many rounds can Jett Lawrence miss and still win the title?",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Miss one, and he still wins 48 seasons in 100. Miss three, just 13.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "Miss five, and it's three.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "In one of those he's 119 points down, then wins ten of the last twelve.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "He's still 86 behind Hunter with five to go. Then Hunter crashes in a heat race,",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "rushes back too early, and gets hurt again.",
+   "gap": 0
+  },
+  {
+   "key": "b4",
+   "text": "It's Jett or Roczen in Salt Lake, and Jett takes it by one point.",
+   "gap": 0
+  },
+  {
+   "key": "pay",
+   "text": "Miss six, though, and he never wins it.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

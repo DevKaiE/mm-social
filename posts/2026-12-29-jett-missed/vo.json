@@ -1,0 +1,62 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "bm_george",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "How many rounds can Jett Lawrence miss and still win the title?",
+   "start": 0.2,
+   "dur": 3.41
+  },
+  {
+   "key": "lean",
+   "text": "Miss one, and he still wins 48 seasons in 100. Miss three, just 13.",
+   "start": 3.61,
+   "dur": 4.76
+  },
+  {
+   "key": "snap",
+   "text": "Miss five, and it's three.",
+   "start": 8.37,
+   "dur": 1.51
+  },
+  {
+   "key": "b1",
+   "text": "In one of those he's 119 points down, then wins ten of the last twelve.",
+   "start": 9.89,
+   "dur": 4.91
+  },
+  {
+   "key": "b2",
+   "text": "He's still 86 behind Hunter with five to go. Then Hunter crashes in a heat race,",
+   "start": 14.79,
+   "dur": 4.89
+  },
+  {
+   "key": "b3",
+   "text": "rushes back too early, and gets hurt again.",
+   "start": 19.68,
+   "dur": 2.43
+  },
+  {
+   "key": "b4",
+   "text": "It's Jett or Roczen in Salt Lake, and Jett takes it by one point.",
+   "start": 22.11,
+   "dur": 3.93
+  },
+  {
+   "key": "pay",
+   "text": "Miss six, though, and he never wins it.",
+   "start": 26.03,
+   "dur": 2.05
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "start": 28.08,
+   "dur": 2.99
+  }
+ ],
+ "total": 32.67
+}
