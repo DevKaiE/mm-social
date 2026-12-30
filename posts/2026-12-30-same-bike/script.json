@@ -1,0 +1,57 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "speed": 1.25,
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "say": {
+  "450": "four-fifty",
+  "57": "fifty-seven",
+  "62": "sixty-two"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "I gave every 450 rider Jett Lawrence's bike. Does he still win?",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Over a hundred Supercross seasons, Jett takes 57 titles.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "On their own bikes, he takes 62. So it's mostly the rider.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "But look at Chase Sexton. His Honda's a satellite bike, a step behind Jett's.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Put him on the factory one, and he wins almost three times as many races.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "One year, the Lawrences get hurt early, and Sexton wins the title by eleven.",
+   "gap": 0
+  },
+  {
+   "key": "pay",
+   "text": "So on your team, do you pay for the rider, or the bike?",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

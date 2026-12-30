@@ -1,0 +1,56 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "bm_george",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "I gave every 450 rider Jett Lawrence's bike. Does he still win?",
+   "start": 0.2,
+   "dur": 3.9
+  },
+  {
+   "key": "lean",
+   "text": "Over a hundred Supercross seasons, Jett takes 57 titles.",
+   "start": 4.1,
+   "dur": 3.75
+  },
+  {
+   "key": "snap",
+   "text": "On their own bikes, he takes 62. So it's mostly the rider.",
+   "start": 7.86,
+   "dur": 3.71
+  },
+  {
+   "key": "b1",
+   "text": "But look at Chase Sexton. His Honda's a satellite bike, a step behind Jett's.",
+   "start": 11.57,
+   "dur": 4.5
+  },
+  {
+   "key": "b2",
+   "text": "Put him on the factory one, and he wins almost three times as many races.",
+   "start": 16.07,
+   "dur": 4.07
+  },
+  {
+   "key": "b3",
+   "text": "One year, the Lawrences get hurt early, and Sexton wins the title by eleven.",
+   "start": 20.15,
+   "dur": 4.39
+  },
+  {
+   "key": "pay",
+   "text": "So on your team, do you pay for the rider, or the bike?",
+   "start": 24.54,
+   "dur": 2.92
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "start": 27.46,
+   "dur": 2.99
+  }
+ ],
+ "total": 32.05
+}
