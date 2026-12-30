@@ -1,0 +1,56 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "bm_george",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Should Cole Davies skip to the 450 now? I ran it a hundred times.",
+   "start": 0.2,
+   "dur": 3.82
+  },
+  {
+   "key": "lean",
+   "text": "I put him next to Haiden Deegan at Yamaha for the whole Supercross season.",
+   "start": 4.02,
+   "dur": 4.07
+  },
+  {
+   "key": "snap",
+   "text": "He never wins the title, and most often he ends up ninth.",
+   "start": 8.09,
+   "dur": 3.33
+  },
+  {
+   "key": "b1",
+   "text": "But ten times, he beats Deegan over the season.",
+   "start": 11.42,
+   "dur": 2.67
+  },
+  {
+   "key": "b2",
+   "text": "In his best one, he's four points up on him before the last round.",
+   "start": 14.09,
+   "dur": 3.33
+  },
+  {
+   "key": "b3",
+   "text": "Deegan doesn't score, and Davies is second, behind only Jett.",
+   "start": 17.42,
+   "dur": 3.73
+  },
+  {
+   "key": "pay",
+   "text": "So do you move him up now, or give him one more year?",
+   "start": 21.15,
+   "dur": 2.75
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "start": 23.9,
+   "dur": 2.99
+  }
+ ],
+ "total": 28.49
+}

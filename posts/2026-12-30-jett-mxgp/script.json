@@ -1,0 +1,59 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "speed": 1.25,
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "say": {
+  "MXGP": "M X G P",
+  "73": "seventy-three",
+  "21": "twenty-one",
+  "35": "thirty-five",
+  "Arnhem": "Arnem"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Could Jett Lawrence beat Herlings in MXGP? I ran it a hundred times.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Same factory Honda, all twenty rounds, and Jett takes the title 73 times. Herlings gets 21.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "But this one goes wrong. He's hurt in Sweden, and he misses Arnhem.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "So with four rounds left, he's 35 points behind Herlings.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Then he wins every moto that's left, all eight of them,",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "and he's champion by five.",
+   "gap": 0
+  },
+  {
+   "key": "pay",
+   "text": "So who's your money on, Jett or Herlings?",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

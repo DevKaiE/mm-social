@@ -1,0 +1,55 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "speed": 1.25,
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "say": {
+  "450": "four-fifty", "Haiden": "Hayden"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Should Cole Davies skip to the 450 now? I ran it a hundred times.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "I put him next to Haiden Deegan at Yamaha for the whole Supercross season.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "He never wins the title, and most often he ends up ninth.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "But ten times, he beats Deegan over the season.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "In his best one, he's four points up on him before the last round.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "Deegan doesn't score, and Davies is second, behind only Jett.",
+   "gap": 0
+  },
+  {
+   "key": "pay",
+   "text": "So do you move him up now, or give him one more year?",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

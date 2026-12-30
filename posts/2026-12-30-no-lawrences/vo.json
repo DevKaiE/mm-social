@@ -1,0 +1,56 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "bm_george",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "No Lawrences in Supercross. Who wins the title? I ran it a hundred times.",
+   "start": 0.2,
+   "dur": 4.57
+  },
+  {
+   "key": "lean",
+   "text": "Deegan wins 48 of them, Roczen gets 35, and Cooper Webb 14.",
+   "start": 4.77,
+   "dur": 4.61
+  },
+  {
+   "key": "snap",
+   "text": "And twice, it finishes in a dead tie.",
+   "start": 9.37,
+   "dur": 2.33
+  },
+  {
+   "key": "b1",
+   "text": "Here, three riders reach Salt Lake City within five points.",
+   "start": 11.7,
+   "dur": 3.31
+  },
+  {
+   "key": "b2",
+   "text": "Webb wins it, Deegan's second, and now they're both on 327.",
+   "start": 15.01,
+   "dur": 4.03
+  },
+  {
+   "key": "b3",
+   "text": "So it comes down to race wins. Deegan has three, Webb has seven.",
+   "start": 19.04,
+   "dur": 3.78
+  },
+  {
+   "key": "pay",
+   "text": "Cooper Webb's the champion. Who would you pick?",
+   "start": 22.81,
+   "dur": 2.39
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "start": 25.2,
+   "dur": 2.99
+  }
+ ],
+ "total": 29.79
+}

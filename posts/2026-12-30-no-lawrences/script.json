@@ -1,0 +1,59 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "speed": 1.25,
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "say": {
+  "48": "forty-eight",
+  "35": "thirty-five",
+  "14": "fourteen",
+  "327": "three twenty-seven",
+  "Roczen": "Rock-zen"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "No Lawrences in Supercross. Who wins the title? I ran it a hundred times.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Deegan wins 48 of them, Roczen gets 35, and Cooper Webb 14.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "And twice, it finishes in a dead tie.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "Here, three riders reach Salt Lake City within five points.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Webb wins it, Deegan's second, and now they're both on 327.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "So it comes down to race wins. Deegan has three, Webb has seven.",
+   "gap": 0
+  },
+  {
+   "key": "pay",
+   "text": "Cooper Webb's the champion. Who would you pick?",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

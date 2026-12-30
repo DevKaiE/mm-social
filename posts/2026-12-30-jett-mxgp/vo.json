@@ -1,0 +1,56 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "bm_george",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Could Jett Lawrence beat Herlings in MXGP? I ran it a hundred times.",
+   "start": 0.2,
+   "dur": 4.52
+  },
+  {
+   "key": "lean",
+   "text": "Same factory Honda, all twenty rounds, and Jett takes the title 73 times. Herlings gets 21.",
+   "start": 4.72,
+   "dur": 6.46
+  },
+  {
+   "key": "snap",
+   "text": "But this one goes wrong. He's hurt in Sweden, and he misses Arnhem.",
+   "start": 11.19,
+   "dur": 3.69
+  },
+  {
+   "key": "b1",
+   "text": "So with four rounds left, he's 35 points behind Herlings.",
+   "start": 14.88,
+   "dur": 3.52
+  },
+  {
+   "key": "b2",
+   "text": "Then he wins every moto that's left, all eight of them,",
+   "start": 18.4,
+   "dur": 2.9
+  },
+  {
+   "key": "b3",
+   "text": "and he's champion by five.",
+   "start": 21.3,
+   "dur": 1.77
+  },
+  {
+   "key": "pay",
+   "text": "So who's your money on, Jett or Herlings?",
+   "start": 23.07,
+   "dur": 2.3
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "start": 25.37,
+   "dur": 2.99
+  }
+ ],
+ "total": 29.96
+}
