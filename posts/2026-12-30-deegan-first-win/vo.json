@@ -1,0 +1,56 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "bm_george",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "When does Haiden Deegan win his first 450 Supercross? I ran it a hundred times.",
+   "start": 0.2,
+   "dur": 4.82
+  },
+  {
+   "key": "lean",
+   "text": "He wins on debut at Anaheim in 17 of them, and by round five it's 51.",
+   "start": 5.02,
+   "dur": 4.74
+  },
+  {
+   "key": "snap",
+   "text": "But in another 17, he goes all season without a win.",
+   "start": 9.76,
+   "dur": 3.24
+  },
+  {
+   "key": "b1",
+   "text": "The longest wait? He's second six times before he finally wins, in Denver, round sixteen.",
+   "start": 13.0,
+   "dur": 5.27
+  },
+  {
+   "key": "b2",
+   "text": "Hunter Lawrence came in 49 points up, and he doesn't score again.",
+   "start": 18.27,
+   "dur": 3.75
+  },
+  {
+   "key": "b3",
+   "text": "Deegan still loses the title by four.",
+   "start": 22.02,
+   "dur": 2.37
+  },
+  {
+   "key": "pay",
+   "text": "Does he ever win it in year one? Four times.",
+   "start": 24.39,
+   "dur": 2.62
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "start": 27.02,
+   "dur": 2.99
+  }
+ ],
+ "total": 31.6
+}
