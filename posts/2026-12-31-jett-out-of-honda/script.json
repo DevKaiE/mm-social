@@ -1,0 +1,15 @@
+{
+ "engine": "elevenlabs", "voice": "JBFqnCBsd6RMkjVDRZzb", "speed": 1.25, "continuous": true,
+ "voice_settings": {"stability": 0.4, "style": 0.35},
+ "say": {"100": "a hundred", "99": "ninety-nine"},
+ "lines": [
+  {"key": "hook", "text": "Would Jett Lawrence quit Honda for double the money? I tried it 100 times.", "gap": 0},
+  {"key": "lean", "text": "It's Suzuki asking, and he'd be their number one.", "gap": 0},
+  {"key": "snap", "text": "He says yes, but Honda gets to match it, and he only leaves once.", "gap": 0},
+  {"key": "b1", "text": "So I ran the same seasons again, but at Honda, Jett and Hunter are equals.", "gap": 0},
+  {"key": "b2", "text": "Same offer, and now he leaves all 100 times.", "gap": 0},
+  {"key": "b3", "text": "He wants to be number one, and without that, keeping him costs more than Honda will pay.", "gap": 0},
+  {"key": "pay", "text": "But Hunter wants that seat too. So who would you give it to?", "gap": 0},
+  {"key": "end", "text": "Free demo's in bio. It plays best on PC.", "gap": 0}
+ ]
+}
