@@ -1,0 +1,11 @@
+{"engine":"elevenlabs","voice":"JBFqnCBsd6RMkjVDRZzb","speed":1.25,"continuous":true,"voice_settings":{"stability":0.4,"style":0.35},
+"say":{"169":"a hundred and sixty-nine","300":"three hundred","100":"a hundred","27":"twenty-seven","24":"twenty-four","48":"forty-eight","20":"twenty","19":"nineteen","18":"eighteen","Assen":"Ah-sen","US":"U.S."},
+"lines":[
+{"key":"hook","text":"Can Jett and Hunter Lawrence beat Belgium at the Nations? I ran it 100 times.","gap":0},
+{"key":"lean","text":"Between them, the two brothers win 169 of the 300 races.","gap":0},
+{"key":"snap","text":"Belgium wins it 24 times and Australia gets 27. But the US wins 48.","gap":0},
+{"key":"b1","text":"See, it takes three riders, and your best five results count.","gap":0},
+{"key":"b2","text":"So here Hunter wins a race, Jett wins a race, and Australia's on 20 points.","gap":0},
+{"key":"b3","text":"The US has 19, and Belgium wins it on 18.","gap":0},
+{"key":"pay","text":"So who's your pick for Assen?","gap":0},
+{"key":"end","text":"Free demo's in bio. It plays best on PC.","gap":0}]}

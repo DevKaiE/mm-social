@@ -1,0 +1,56 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "bm_george",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Can Jett and Hunter Lawrence beat Belgium at the Nations? I ran it 100 times.",
+   "start": 0.2,
+   "dur": 4.76
+  },
+  {
+   "key": "lean",
+   "text": "Between them, the two brothers win 169 of the 300 races.",
+   "start": 4.96,
+   "dur": 4.54
+  },
+  {
+   "key": "snap",
+   "text": "Belgium wins it 24 times and Australia gets 27. But the US wins 48.",
+   "start": 9.5,
+   "dur": 5.65
+  },
+  {
+   "key": "b1",
+   "text": "See, it takes three riders, and your best five results count.",
+   "start": 15.15,
+   "dur": 3.24
+  },
+  {
+   "key": "b2",
+   "text": "So here Hunter wins a race, Jett wins a race, and Australia's on 20 points.",
+   "start": 18.4,
+   "dur": 4.57
+  },
+  {
+   "key": "b3",
+   "text": "The US has 19, and Belgium wins it on 18.",
+   "start": 22.96,
+   "dur": 3.43
+  },
+  {
+   "key": "pay",
+   "text": "So who's your pick for Assen?",
+   "start": 26.4,
+   "dur": 1.73
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "start": 28.13,
+   "dur": 2.99
+  }
+ ],
+ "total": 32.71
+}
