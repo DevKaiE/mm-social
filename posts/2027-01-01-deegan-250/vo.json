@@ -1,0 +1,50 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "bm_george",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Can anyone beat Haiden Deegan on a 250? I put him back there 200 times.",
+   "start": 0.2,
+   "dur": 4.74
+  },
+  {
+   "key": "lean",
+   "text": "He wins the 250 West title in 185 of them. In the 450 class, he got 17.",
+   "start": 4.94,
+   "dur": 6.23
+  },
+  {
+   "key": "snap",
+   "text": "And once, nobody does. He goes 10 for 10 in Supercross, and 22 for 22 outdoors.",
+   "start": 11.17,
+   "dur": 5.48
+  },
+  {
+   "key": "b1",
+   "text": "But in this one he's hurt at the first outdoor round, and Sacha Coenen's gone.",
+   "start": 16.65,
+   "dur": 4.22
+  },
+  {
+   "key": "b2",
+   "text": "Deegan wins 16 of the 22 motos, and he still loses the title by two points.",
+   "start": 20.87,
+   "dur": 5.08
+  },
+  {
+   "key": "pay",
+   "text": "So yeah, he was ready for the 450. How many titles does he win there?",
+   "start": 25.95,
+   "dur": 4.01
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "start": 29.96,
+   "dur": 2.99
+  }
+ ],
+ "total": 34.55
+}

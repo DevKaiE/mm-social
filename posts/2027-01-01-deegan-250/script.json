@@ -1,0 +1,59 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "speed": 1.25,
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "say": {
+  "Haiden": "Hayden",
+  "250": "two-fifty",
+  "450": "four-fifty",
+  "200": "two hundred",
+  "185": "a hundred and eighty-five",
+  "17": "seventeen",
+  "22": "twenty-two",
+  "16": "sixteen",
+  "Sacha Coenen": "Sasha Koonen",
+  "10": "ten"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Can anyone beat Haiden Deegan on a 250? I put him back there 200 times.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "He wins the 250 West title in 185 of them. In the 450 class, he got 17.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "And once, nobody does. He goes 10 for 10 in Supercross, and 22 for 22 outdoors.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "But in this one he's hurt at the first outdoor round, and Sacha Coenen's gone.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Deegan wins 16 of the 22 motos, and he still loses the title by two points.",
+   "gap": 0
+  },
+  {
+   "key": "pay",
+   "text": "So yeah, he was ready for the 450. How many titles does he win there?",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}
