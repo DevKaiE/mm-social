@@ -1,0 +1,56 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "bm_george",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "What if nobody got hurt in Supercross? I ran it two hundred times.",
+   "start": 0.2,
+   "dur": 3.73
+  },
+  {
+   "key": "lean",
+   "text": "Jett Lawrence goes from 111 titles to 123.",
+   "start": 3.93,
+   "dur": 4.46
+  },
+  {
+   "key": "snap",
+   "text": "But Ken Roczen drops from 17 to four.",
+   "start": 8.39,
+   "dur": 2.73
+  },
+  {
+   "key": "b1",
+   "text": "In sixteen of those 17, at least one Lawrence had been hurt.",
+   "start": 11.12,
+   "dur": 3.65
+  },
+  {
+   "key": "b2",
+   "text": "Haiden Deegan still wins eleven. In this one, he and both Lawrences start the last round within a point.",
+   "start": 14.77,
+   "dur": 5.8
+  },
+  {
+   "key": "b3",
+   "text": "Hunter's third, Deegan's second, and he's champion by one.",
+   "start": 20.57,
+   "dur": 3.16
+  },
+  {
+   "key": "pay",
+   "text": "So who needs everyone healthy, and who doesn't?",
+   "start": 23.73,
+   "dur": 2.5
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "start": 26.23,
+   "dur": 2.99
+  }
+ ],
+ "total": 30.81
+}

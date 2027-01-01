@@ -1,0 +1,58 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "speed": 1.25,
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "say": {
+  "Roczen": "Rock-zen",
+  "111": "a hundred and eleven",
+  "123": "a hundred and twenty-three",
+  "17": "seventeen"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "What if nobody got hurt in Supercross? I ran it two hundred times.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "Jett Lawrence goes from 111 titles to 123.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "But Ken Roczen drops from 17 to four.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "In sixteen of those 17, at least one Lawrence had been hurt.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Haiden Deegan still wins eleven. In this one, he and both Lawrences start the last round within a point.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "Hunter's third, Deegan's second, and he's champion by one.",
+   "gap": 0
+  },
+  {
+   "key": "pay",
+   "text": "So who needs everyone healthy, and who doesn't?",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}
