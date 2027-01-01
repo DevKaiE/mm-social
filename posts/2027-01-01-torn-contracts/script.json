@@ -1,0 +1,59 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "speed": 1.25,
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "say": {
+  "115": "a hundred and fifteen",
+  "93": "ninety-three",
+  "158": "a hundred and fifty-eight",
+  "112": "a hundred and twelve",
+  "111": "a hundred and eleven"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Say Jett Lawrence is a free agent tonight. Does he go back to Honda?",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "I ripped up every Supercross contract and ran it two hundred times.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "He leaves in 115 of them, mostly for Suzuki.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "Honda keeps both brothers five times, and loses them both in 93.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "Haiden Deegan goes straight back to Yamaha in 158.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "And in this one, Chase Sexton joins Hunter at Suzuki, then beats him to the title by three.",
+   "gap": 0
+  },
+  {
+   "key": "pay",
+   "text": "But Jett still wins the most. 111 titles before, 112 after.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}
