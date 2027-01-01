@@ -1,0 +1,56 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "bm_george",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Could Herlings beat Jett Lawrence in America? I gave him 200 summers.",
+   "start": 0.2,
+   "dur": 4.2
+  },
+  {
+   "key": "lean",
+   "text": "He's only raced one US national, back in 2017, and he won both motos.",
+   "start": 4.4,
+   "dur": 5.35
+  },
+  {
+   "key": "snap",
+   "text": "But over a whole summer, he never wins the title. Not once.",
+   "start": 9.76,
+   "dur": 3.43
+  },
+  {
+   "key": "b1",
+   "text": "Jett gets 102 of them, Hunter gets 68, and Herlings is usually around fifth.",
+   "start": 13.19,
+   "dur": 5.23
+  },
+  {
+   "key": "b2",
+   "text": "Then you get to the deep sand at Southwick, and he wins 50 motos there.",
+   "start": 18.42,
+   "dur": 3.65
+  },
+  {
+   "key": "b3",
+   "text": "In this one he wins them both, and Jett's third and second behind him.",
+   "start": 22.07,
+   "dur": 3.84
+  },
+  {
+   "key": "pay",
+   "text": "So yeah, he can beat Jett. Just not all summer.",
+   "start": 25.91,
+   "dur": 2.73
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "start": 28.64,
+   "dur": 2.99
+  }
+ ],
+ "total": 33.22
+}
