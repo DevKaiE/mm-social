@@ -1,0 +1,42 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "speed": 1.18,
+ "say": {
+  "Roczen": "Rock-zen",
+  "Jett": "Jet"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Jett Lawrence is ninth at Anaheim 1. Can he still win it?",
+   "gap": 0.5
+  },
+  {
+   "key": "b1",
+   "text": "By lap six he's third, but Roczen's five seconds up the road.",
+   "gap": 0.6
+  },
+  {
+   "key": "b2",
+   "text": "He gets past his brother, and the gap keeps coming down.",
+   "gap": 1.1
+  },
+  {
+   "key": "b3",
+   "text": "One lap to go. One second.",
+   "gap": 4.5
+  },
+  {
+   "key": "pay",
+   "text": "And he gets him, right before the line.",
+   "gap": 0.3
+  },
+  {
+   "key": "end",
+   "text": "Now run a team yourself. The demo's free, and the link's in my bio.",
+   "gap": 0
+  }
+ ],
+ "tail": 0.7
+}
