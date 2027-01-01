@@ -1,0 +1,62 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "speed": 1.3,
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "say": {
+  "Anaheim": "Anna-hime",
+  "89": "eighty-nine",
+  "59": "fifty-nine",
+  "29": "twenty-nine",
+  "111": "a hundred and eleven",
+  "50": "fifty",
+  "22": "twenty-two",
+  "200": "two hundred"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Does winning Anaheim 1 win Jett Lawrence the title? I ran 200 seasons.",
+   "gap": 0
+  },
+  {
+   "key": "lean",
+   "text": "He wins it in 89, and he's champion in 59 of those.",
+   "gap": 0
+  },
+  {
+   "key": "snap",
+   "text": "When anyone else wins it, it's 29 out of 111.",
+   "gap": 0
+  },
+  {
+   "key": "b1",
+   "text": "In real life, it's one of the last five winners, and that was Jett.",
+   "gap": 0
+  },
+  {
+   "key": "b2",
+   "text": "But in this one, Jett wins the first two, and Hunter's hurt before the first gate drop. He's 50 points down.",
+   "gap": 0
+  },
+  {
+   "key": "b3",
+   "text": "By round ten Hunter leads, and he wins the title by 22.",
+   "gap": 0
+  },
+  {
+   "key": "pay",
+   "text": "So for Jett, it's about two in three.",
+   "gap": 0
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "gap": 0
+  }
+ ]
+}

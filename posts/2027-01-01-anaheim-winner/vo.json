@@ -1,0 +1,56 @@
+{
+ "engine": "kokoro",
+ "model": null,
+ "voice": "bm_george",
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Does winning Anaheim 1 win Jett Lawrence the title? I ran 200 seasons.",
+   "start": 0.2,
+   "dur": 4.61
+  },
+  {
+   "key": "lean",
+   "text": "He wins it in 89, and he's champion in 59 of those.",
+   "start": 4.81,
+   "dur": 3.54
+  },
+  {
+   "key": "snap",
+   "text": "When anyone else wins it, it's 29 out of 111.",
+   "start": 8.35,
+   "dur": 3.58
+  },
+  {
+   "key": "b1",
+   "text": "In real life, it's one of the last five winners, and that was Jett.",
+   "start": 11.93,
+   "dur": 3.39
+  },
+  {
+   "key": "b2",
+   "text": "But in this one, Jett wins the first two, and Hunter's hurt before the first gate drop. He's 50 points down.",
+   "start": 15.33,
+   "dur": 5.91
+  },
+  {
+   "key": "b3",
+   "text": "By round ten Hunter leads, and he wins the title by 22.",
+   "start": 21.23,
+   "dur": 3.41
+  },
+  {
+   "key": "pay",
+   "text": "So for Jett, it's about two in three.",
+   "start": 24.65,
+   "dur": 2.13
+  },
+  {
+   "key": "end",
+   "text": "Free demo's in bio. It plays best on PC.",
+   "start": 26.78,
+   "dur": 2.94
+  }
+ ],
+ "total": 31.33
+}
