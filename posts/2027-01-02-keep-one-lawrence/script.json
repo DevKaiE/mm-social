@@ -1,0 +1,59 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "speed": 1.22,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "say": {
+  "Jett": "Jet",
+  "112": "a hundred and twelve",
+  "200": "two hundred",
+  "111": "a hundred and eleven",
+  "74": "seventy-four"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "You run Honda and can only keep one Lawrence. Jett or Hunter?",
+   "gap": 0.3
+  },
+  {
+   "key": "pick",
+   "text": "Hunter's three hundred grand cheaper.",
+   "gap": 1.1
+  },
+  {
+   "key": "b1",
+   "text": "Keep Jett, and Honda wins 112 of 200 titles.",
+   "gap": 0.3
+  },
+  {
+   "key": "b2",
+   "text": "Keep Hunter, and it's 74. Jett wins 111 at Suzuki.",
+   "gap": 0.4
+  },
+  {
+   "key": "snap",
+   "text": "But say you kept Hunter. Last race, level on points.",
+   "gap": 0.25
+  },
+  {
+   "key": "race",
+   "text": "Jett gets past him, then Hunter does it again.",
+   "gap": 0.75
+  },
+  {
+   "key": "pay",
+   "text": "Hunter wins the title by three.",
+   "gap": 0.5
+  },
+  {
+   "key": "end",
+   "text": "So who'd you keep? Free demo, link in my bio.",
+   "gap": 0
+  }
+ ],
+ "tail": 0.7
+}
