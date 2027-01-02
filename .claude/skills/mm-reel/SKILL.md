@@ -111,7 +111,7 @@ match the data. After rendering, check the file: duration, frame count (duration
 
 Caption per `/channel_private/instagram.md` and the game repo's `docs/marketing/voice.md` (`/ig-caption` can lint it).
 Every caption ends with the demo line plus the PC line, e.g. "Free demo in bio, you get the whole first season. It
-plays best on PC, so grab it on your computer. Full game from $4." Then publish as a Reel through the Graph API exactly as that file says (video URL on raw.githubusercontent.com of
+plays best on PC, so grab it on your computer. Full game $7.99." Then publish as a Reel through the Graph API exactly as that file says (video URL on raw.githubusercontent.com of
 this repo, `posts/<date>-<topic>/reel.mp4`, poll until FINISHED). Keep `script.json`, the reel's `.tsx` and its data
 next to the video in `posts/<date>-<topic>/` so it can be re-rendered, and log it in `POSTED.md`.
 
