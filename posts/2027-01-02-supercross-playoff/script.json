@@ -1,0 +1,58 @@
+{
+ "engine": "elevenlabs",
+ "voice": "JBFqnCBsd6RMkjVDRZzb",
+ "speed": 1.22,
+ "continuous": true,
+ "voice_settings": {
+  "stability": 0.4,
+  "style": 0.35
+ },
+ "say": {
+  "Jett's": "Jet's",
+  "Jett": "Jet",
+  "97": "ninety-seven",
+  "13": "thirteen",
+  "102": "a hundred and two",
+  "200": "two hundred",
+  "84": "eighty-four",
+  "111": "a hundred and eleven"
+ },
+ "lines": [
+  {
+   "key": "hook",
+   "text": "Jett's up 97 points with one race to go. Should that be enough?",
+   "gap": 0.25
+  },
+  {
+   "key": "rule",
+   "text": "Say there's a playoff. Top four start level, best finish takes it.",
+   "gap": 0.35
+  },
+  {
+   "key": "snap",
+   "text": "Two laps to go, Jett's still leading.",
+   "gap": 0.5
+  },
+  {
+   "key": "pass",
+   "text": "Then Deegan gets him.",
+   "gap": 0.9
+  },
+  {
+   "key": "pay",
+   "text": "Jett won 13 rounds. Deegan won one, and he's the champion.",
+   "gap": 0.4
+  },
+  {
+   "key": "num",
+   "text": "I ran 200 seasons. A playoff changes the champion in 102 of them.",
+   "gap": 0.45
+  },
+  {
+   "key": "end",
+   "text": "So, would you want one? Free demo, link in my bio.",
+   "gap": 0
+  }
+ ],
+ "tail": 0.7
+}
